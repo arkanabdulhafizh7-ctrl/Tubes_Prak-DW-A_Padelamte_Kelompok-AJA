@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservasi Lapangan - PadelMate</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+    <input type="checkbox" id="themeSwitch" class="state-toggle" aria-hidden="true">
+
+    <div class="page-shell">
+        <header class="sticky-top">
+            <nav class="navbar navbar-expand-lg navbar-dark custom-navbar" aria-label="Navigasi utama">
+                <div class="container">
+                    <a class="brand" href="index.html#beranda"><span class="brand-mark"></span>PADEL<em>MATE</em></a>
+
+                    <input type="checkbox" id="navToggle" class="state-toggle" aria-hidden="true">
+                    <label for="navToggle" class="navbar-toggler" aria-label="Buka atau tutup menu navigasi">
+                        <span class="navbar-toggler-icon"></span>
+                    </label>
+
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto align-items-lg-center">
+                            <li class="nav-item"><a class="nav-link" href="index.html#beranda">Beranda</a></li>
+                            <li class="nav-item"><a class="nav-link" href="index.html#lapangan">Lapangan &amp; Fasilitas</a></li>
+                            <li class="nav-item"><a class="nav-link" href="index.html#tata-tertib">Aturan Main</a></li>
+                            <li class="nav-item"><a class="nav-link" href="index.html#faq">FAQ</a></li>
+                            <li class="nav-item"><a class="nav-link" href="index.html#lokasi">Lokasi</a></li>
+                            <li class="nav-item ms-lg-2">
+                                <label for="themeSwitch" class="theme-toggle" title="Ganti mode terang / gelap">
+                                    <svg class="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+                                    <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+                                </label>
+                            </li>
+                            <li class="nav-item ms-lg-3">
+                                <a class="btn btn-club nav-cta is-current" href="reservasi.html">Reservasi Sekarang</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="page-hero">
+                <div class="container">
+                    <a class="back-link" href="index.html">&larr; Kembali ke beranda</a>
+                    <h1 class="display page-title">Reservasi Lapangan</h1>
+                    <p class="page-lead">Pilih lapangan, tanggal, durasi, dan jam bermain yang masih tersedia.</p>
+                    <ol class="stepper">
+                        <li class="is-active"><span>1</span>Pilih jadwal</li>
+                        <li><span>2</span>Isi data</li>
+                        <li><span>3</span>Konfirmasi</li>
+                    </ol>
+                </div>
+            </section>
+
+            <section class="section-pad reserve-section res-section" id="form">
+                <div class="container">
+                    <!-- Kartu Konfirmasi (muncul setelah klik Ya, konfirmasi pada modal) -->
+                    <div class="confirm target-confirm" id="konfirmasi">
+                        <div class="tick-badge">&#10003;</div>
+                        <h2 class="display">Reservasi berhasil dicatat</h2>
+                        <p class="muted-text">Simpan dan tunjukkan kode booking ini saat registrasi ulang di lokasi.</p>
+                        <div class="code">PM-7K2QXD</div>
+                        <dl class="confirm-list">
+                            <div><dt>Status Booking</dt><dd>Terkonfirmasi</dd></div>
+                            <div><dt>Lokasi Arena</dt><dd>PadelMate Jagakarsa, Jakarta Selatan</dd></div>
+                            <div><dt>Registrasi Ulang</dt><dd>Maksimal 15 menit sebelum jadwal</dd></div>
+                        </dl>
+                        <p class="slot-note">Simulasi HTML &amp; CSS murni (tanpa JavaScript / server).</p>
+                        <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
+                            <a class="btn btn-ghost btn-ghost-dark" href="reservasi.html">Buat reservasi baru</a>
+                            <a class="btn btn-solid" href="index.html">Kembali ke beranda</a>
+                        </div>
+                    </div>
+
+                    <!-- Area Utama Formulir & Informasi Tarif -->
+                    <div class="row g-4 g-xl-5" id="bookingArea">
+                        <div class="col-lg-7">
+                            <div class="form-wrapper p-4 p-md-5">
+                                <form action="#modalKonfirmasi" id="formReservasi">
+                                    <h2 class="display form-title">Formulir Reservasi Lapangan</h2>
+                                    <p class="form-note">Lengkapi seluruh kolom bertanda * di bawah ini.</p>
+
+                                    <div class="row g-4">
+                                        <!-- Lapangan -->
+                                        <div class="col-md-7">
+                                            <label for="pilihLapangan" class="form-label">Pilih Lapangan *</label>
+                                            <select class="form-select custom-input" id="pilihLapangan" name="lapangan" required>
+                                                <option value="" selected disabled>-- Pilih Arena Padel --</option>
+                                                <option value="indoor-a">Indoor Arena A (Rp 350.000/jam)</option>
+                                                <option value="indoor-b">Indoor Arena B (Rp 300.000/jam)</option>
+                                                <option value="outdoor">Outdoor Sky Court (Rp 250.000/jam)</option>
+                                            </select>
+                                        </div>
+
+                                        <!-- Tanggal -->
+                                        <div class="col-md-5">
+                                            <label for="tanggal" class="form-label">Tanggal Bermain *</label>
+                                            <input type="date" class="form-control custom-input" id="tanggal" name="tanggal" required>
+                                        </div>
+
+                                        <!-- Durasi -->
+                                        <div class="col-12">
+                                            <span class="form-label d-block">Durasi Bermain *</span>
+                                            <div class="duration-options">
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" name="durasi" id="durasi1" value="1" required>
+                                                    <label class="form-check-label" for="durasi1">1 Jam</label>
+                                                </div>
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" name="durasi" id="durasi2" value="2">
+                                                    <label class="form-check-label" for="durasi2">2 Jam</label>
+                                                </div>
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" name="durasi" id="durasi3" value="3">
+                                                    <label class="form-check-label" for="durasi3">3 Jam</label>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Jam Mulai -->
+                                        <div class="col-12">
+                                            <div class="d-flex justify-content-between align-items-end flex-wrap gap-2 mb-2">
+                                                <span class="form-label mb-0">Jam Mulai *</span>
+                                                <span class="slot-legend">
+                                                    <i class="lg free"></i>Tersedia
+                                                    <i class="lg booked"></i>Terisi
+                                                    <i class="lg sel"></i>Dipilih
+                                                </span>
+                                            </div>
+
+                                            <div class="slots">
+                                                <label class="slot-radio">
+                                                    <input type="radio" name="jam_mulai" value="07.00" required>
+                                                    <span class="slot">07.00<small class="st-free">Tersedia</small><small class="st-sel">Dipilih</small></span>
+                                                </label>
+                                                <span class="slot is-booked">08.00<small>Terisi</small></span>
+                                                <label class="slot-radio">
+                                                    <input type="radio" name="jam_mulai" value="09.00">
+                                                    <span class="slot">09.00<small class="st-free">Tersedia</small><small class="st-sel">Dipilih</small></span>
+                                                </label>
+                                                <label class="slot-radio">
+                                                    <input type="radio" name="jam_mulai" value="10.00">
+                                                    <span class="slot">10.00<small class="st-free">Tersedia</small><small class="st-sel">Dipilih</small></span>
+                                                </label>
+                                                <label class="slot-radio">
+                                                    <input type="radio" name="jam_mulai" value="11.00">
+                                                    <span class="slot">11.00<small class="st-free">Tersedia</small><small class="st-sel">Dipilih</small></span>
+                                                </label>
+                                                <label class="slot-radio">
+                                                    <input type="radio" name="jam_mulai" value="12.00">
+                                                    <span class="slot">12.00<small class="st-free">Tersedia</small><small class="st-sel">Dipilih</small></span>
+                                                </label>
+                                                <span class="slot is-booked">13.00<small>Terisi</small></span>
+                                                <span class="slot is-booked">14.00<small>Terisi</small></span>
+                                                <label class="slot-radio">
+                                                    <input type="radio" name="jam_mulai" value="15.00">
+                                                    <span class="slot">15.00<small class="st-free">Tersedia</small><small class="st-sel">Dipilih</small></span>
+                                                </label>
+                                                <label class="slot-radio">
+                                                    <input type="radio" name="jam_mulai" value="16.00">
+                                                    <span class="slot">16.00<small class="st-free">Tersedia</small><small class="st-sel">Dipilih</small></span>
+                                                </label>
+                                                <label class="slot-radio">
+                                                    <input type="radio" name="jam_mulai" value="17.00">
+                                                    <span class="slot">17.00<small class="st-free">Tersedia</small><small class="st-sel">Dipilih</small></span>
+                                                </label>
+                                                <label class="slot-radio">
+                                                    <input type="radio" name="jam_mulai" value="18.00">
+                                                    <span class="slot">18.00<small class="st-free">Tersedia</small><small class="st-sel">Dipilih</small></span>
+                                                </label>
+                                                <span class="slot is-booked">19.00<small>Terisi</small></span>
+                                                <label class="slot-radio">
+                                                    <input type="radio" name="jam_mulai" value="20.00">
+                                                    <span class="slot">20.00<small class="st-free">Tersedia</small><small class="st-sel">Dipilih</small></span>
+                                                </label>
+                                                <label class="slot-radio">
+                                                    <input type="radio" name="jam_mulai" value="21.00">
+                                                    <span class="slot">21.00<small class="st-free">Tersedia</small><small class="st-sel">Dipilih</small></span>
+                                                </label>
+                                                <label class="slot-radio">
+                                                    <input type="radio" name="jam_mulai" value="22.00">
+                                                    <span class="slot">22.00<small class="st-free">Tersedia</small><small class="st-sel">Dipilih</small></span>
+                                                </label>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-12"><hr class="form-sep"></div>
+
+                                        <!-- Data Pemesan -->
+                                        <div class="col-md-6">
+                                            <label for="nama" class="form-label">Nama Lengkap *</label>
+                                            <input type="text" class="form-control custom-input" id="nama" name="nama" placeholder="Contoh: Farid Zhahir" pattern="\D+" required>
+                                            <div class="invalid-feedback">Nama tidak boleh mengandung angka. Gunakan huruf saja.</div>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label for="email" class="form-label">Alamat Email *</label>
+                                            <input type="email" class="form-control custom-input" id="email" name="email" placeholder="nama@email.com" required>
+                                        </div>
+
+                                        <div class="col-12">
+                                            <label for="catatan" class="form-label">Catatan Tambahan (Opsional)</label>
+                                            <textarea class="form-control custom-input" id="catatan" name="catatan" rows="3" placeholder="Contoh: Sewa 2 raket tambahan &amp; 1 tabung bola"></textarea>
+                                        </div>
+
+                                        <div class="col-12 pt-2">
+                                            <button type="submit" class="btn btn-solid btn-submit">Konfirmasi Reservasi Sekarang</button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Panel Tarif & Ketentuan -->
+                        <div class="col-lg-5">
+                            <aside class="summary">
+                                <h2 class="display">Informasi Tarif</h2>
+                                <dl>
+                                    <div><dt>Indoor Arena A (AC)</dt><dd>Rp 350.000 / jam</dd></div>
+                                    <div><dt>Indoor Arena B</dt><dd>Rp 300.000 / jam</dd></div>
+                                    <div><dt>Outdoor Sky Court</dt><dd>Rp 250.000 / jam</dd></div>
+                                    <div><dt>Sewa Raket Carbon</dt><dd>Rp 50.000 / sesi</dd></div>
+                                    <div class="disc"><dt>Promo member baru</dt><dd>Diskon 20%</dd></div>
+                                </dl>
+                                <div class="total"><span>Jam Pagi</span><strong>07.00 - 11.00</strong></div>
+                                <p class="promo-hint">Booking pertama di jam pagi (07.00 - 11.00 WIB) mendapat diskon 20%. Datang 15 menit sebelum jadwal. Pembatalan maksimal H-1.</p>
+                            </aside>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="row g-4 g-lg-5">
+                    <div class="col-lg-5">
+                        <a class="brand" href="index.html#beranda"><span class="brand-mark"></span>PADEL<em>MATE</em></a>
+                        <p class="mb-0" style="max-width: 24em;">Main padel lebih mudah &amp; seru. Booking lapangan standar internasional dan nikmati fasilitas olahraga modern.</p>
+                    </div>
+                    <div class="col-6 col-lg-3 offset-lg-1">
+                        <h4>Jelajahi</h4>
+                        <ul>
+                            <li><a href="index.html#beranda">Beranda</a></li>
+                            <li><a href="index.html#lapangan">Lapangan &amp; Fasilitas</a></li>
+                            <li><a href="index.html#tata-tertib">Aturan Main</a></li>
+                            <li><a href="index.html#faq">FAQ</a></li>
+                            <li><a href="reservasi.html">Reservasi</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <h4>Kunjungi kami</h4>
+                        <ul>
+                            <li>Jl. Srengseng Sawah, Jagakarsa, Jakarta Selatan</li>
+                            <li>Buka setiap hari 07.00 - 23.00 WIB</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="footer-base mb-0">&copy; 2026 PadelMate Indonesia - Tugas Besar Desain Web Kelompok AJA.</p>
+            </div>
+        </footer>
+
+        <!-- Komponen Modal Konfirmasi (Poin 7) -->
+        <div class="css-modal" id="modalKonfirmasi" role="dialog" aria-modal="true" aria-labelledby="modalKonfirmasiTitle">
+            <a href="#form" class="css-modal-backdrop" aria-label="Tutup modal"></a>
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title" id="modalKonfirmasiTitle">Konfirmasi Reservasi Anda?</h2>
+                        <a href="#form" class="btn-close" aria-label="Tutup"></a>
+                    </div>
+                    <div class="modal-body">
+                        <p class="mb-0">Pastikan pilihan lapangan, tanggal, jam mulai, dan data diri pada formulir sudah sesuai sebelum melanjutkan.</p>
+                    </div>
+                    <div class="modal-footer">
+                        <a href="#form" class="btn btn-ghost">Ubah data</a>
+                        <a href="#konfirmasi" class="btn btn-solid">Ya, konfirmasi</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="#top" class="to-top" aria-label="Kembali ke atas">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+        </a>
+    </div>
+</body>
+</html>

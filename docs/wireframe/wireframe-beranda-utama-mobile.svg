@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="7307" viewBox="0 0 375 7307" font-family="Inter,'Helvetica Neue',Arial,sans-serif">
+<title>Wireframe - Beranda (halaman penuh) - Mobile 375 px</title>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F3F4F6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#CBD0D6" stroke-width="1.6"/></pattern></defs>
+<rect width="375" height="64" fill="#111827"/>
+<text x="16" y="27" font-size="13" font-weight="700" fill="#fff">PadelMate - Wireframe</text>
+<text x="16" y="47" font-size="11" fill="#9CA3AF">Beranda (halaman penuh) | Mobile 375 px</text>
+<g transform="translate(0 64)">
+<rect width="375" height="7243" fill="#FFFFFF"/>
+<rect x="0" y="0" width="375" height="78.4" fill="rgb(199,199,199)" stroke="#D1D5DB"/>
+<text x="31.6" y="47.2" font-size="24.6" font-weight="700" fill="#111827" textLength="99.5" lengthAdjust="spacingAndGlyphs">PADEL</text>
+<rect x="12" y="34.2" width="10" height="10" rx="5" fill="rgb(236,236,236)" stroke="none" stroke-width="1.4"/>
+<text x="140.7" y="47.2" font-size="24.6" font-weight="700" fill="#111827" textLength="85.8" lengthAdjust="spacingAndGlyphs">MATE</text>
+<rect x="308.6" y="16" width="54.4" height="46.4" rx="23.2" fill="#fff" stroke="#6B7280" stroke-width="1.4"/>
+<line x1="327.8" y1="33.2" x2="343.8" y2="33.2" stroke="#374151" stroke-width="2" stroke-linecap="round"/>
+<line x1="327.8" y1="39.2" x2="343.8" y2="39.2" stroke="#374151" stroke-width="2" stroke-linecap="round"/>
+<line x1="327.8" y1="45.2" x2="343.8" y2="45.2" stroke="#374151" stroke-width="2" stroke-linecap="round"/>
+<rect x="0" y="78.4" width="375" height="1269" fill="rgb(199,199,199)" stroke="#D1D5DB"/>
+<rect x="12" y="102.4" width="351" height="94" rx="18" fill="#fff" stroke="#9CA3AF" stroke-width="1.4"/>
+<rect x="181" y="122.6" width="107.9" height="5.9" rx="3" fill="#C9CED6"/>
+<rect x="35.4" y="145.8" width="258.8" height="5.9" rx="3" fill="#C9CED6"/>
+<rect x="35.4" y="169" width="124.8" height="5.9" rx="3" fill="#C9CED6"/>
+<text x="35.4" y="130.3" font-size="13.5" font-weight="700" fill="#111827" textLength="141.9" lengthAdjust="spacingAndGlyphs">Promo Member Baru.</text>
+<path d="M328.2 121.2l12 12M340.2 121.2l-12 12" stroke="#374151" stroke-width="2" stroke-linecap="round"/>
+<text x="49.6" y="265.8" font-size="13.1" font-weight="500" fill="#4B5563" textLength="170.7" lengthAdjust="spacingAndGlyphs">Pusat padel terbaik di kota</text>
+<text x="12" y="335.7" font-size="41.5" font-weight="700" fill="#111827" textLength="306.7" lengthAdjust="spacingAndGlyphs">Main padel lebih</text>
+<text x="12" y="381.1" font-size="41.5" font-weight="700" fill="#111827" textLength="257.8" lengthAdjust="spacingAndGlyphs">mudah &amp; seru</text>
+<text x="12" y="426.5" font-size="41.5" font-weight="700" fill="#111827" textLength="157" lengthAdjust="spacingAndGlyphs">bersama</text>
+<text x="12" y="471.8" font-size="41.5" font-weight="700" fill="#111827" textLength="196" lengthAdjust="spacingAndGlyphs">PadelMate</text>
+<rect x="12" y="516.1" width="318" height="7.4" rx="3.7" fill="#C9CED6"/>
+<rect x="12" y="545.1" width="345.1" height="7.4" rx="3.7" fill="#C9CED6"/>
+<rect x="12" y="574.1" width="322.3" height="7.4" rx="3.7" fill="#C9CED6"/>
+<rect x="12" y="603.1" width="112.5" height="7.4" rx="3.7" fill="#C9CED6"/>
+<rect x="12" y="657" width="351" height="52" rx="26" fill="rgb(242,242,242)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="120.7" y="687.7" font-size="14.6" font-weight="700" fill="#111827" textLength="133.6" lengthAdjust="spacingAndGlyphs">Booking Lapangan</text>
+<rect x="12" y="725" width="351" height="52" rx="26" fill="#fff" stroke="#6B7280" stroke-width="1.4"/>
+<text x="137.8" y="755.7" font-size="14.6" font-weight="700" fill="#111827" textLength="99.4" lengthAdjust="spacingAndGlyphs">Lihat Fasilitas</text>
+<line x1="12" y1="825" x2="363" y2="825" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="27.6" y="867.2" font-size="13.2" font-weight="500" fill="#4B5563" textLength="221.5" lengthAdjust="spacingAndGlyphs">Buka setiap hari 07.00 - 23.00 WIB</text>
+<text x="27.6" y="899.5" font-size="13.2" font-weight="500" fill="#4B5563" textLength="137.5" lengthAdjust="spacingAndGlyphs">Kaca tempered 12mm</text>
+<text x="212.7" y="899.5" font-size="13.2" font-weight="500" fill="#4B5563" textLength="128" lengthAdjust="spacingAndGlyphs">Lampu LED 500 Lux</text>
+<rect x="12" y="946.6" width="351" height="280.8" rx="0" fill="url(#hatch)" stroke="#9CA3AF" stroke-width="1.4"/>
+<rect x="54.1" y="1076" width="266.8" height="22" rx="4" fill="#fff" opacity=".92"/>
+<text x="187.5" y="1091" font-size="11.5" text-anchor="middle" fill="#6B7280" font-weight="600">FOTO: Logo PadelMate dengan monogra...</text>
+<rect x="28" y="1164" width="119.3" height="119.3" rx="22" fill="#fff" stroke="#9CA3AF" stroke-width="1.4"/>
+<rect x="34" y="1170" width="107.3" height="107.3" rx="0" fill="url(#hatch)" stroke="#9CA3AF" stroke-width="1.4"/>
+<rect x="42" y="1212.7" width="91.3" height="22" rx="4" fill="#fff" opacity=".92"/>
+<text x="87.7" y="1227.7" font-size="11.5" text-anchor="middle" fill="#6B7280" font-weight="600">FOTO: Raket dan bola padel</text>
+<rect x="147.8" y="1198.2" width="199.2" height="66" rx="16" fill="rgb(242,242,242)" stroke="none" stroke-width="1.4"/>
+<text x="165.4" y="1246.6" font-size="12.6" font-weight="500" fill="#4B5563" textLength="164" lengthAdjust="spacingAndGlyphs">Club • Courts • Community</text>
+<text x="165.4" y="1227.6" font-size="16.1" font-weight="700" fill="#111827" textLength="105.6" lengthAdjust="spacingAndGlyphs">PADELMATE</text>
+<text x="12" y="1448.7" font-size="33.8" font-weight="700" fill="#111827" textLength="294.5" lengthAdjust="spacingAndGlyphs">Pilihan Lapangan &amp;</text>
+<text x="12" y="1485.6" font-size="33.8" font-weight="700" fill="#111827" textLength="123.5" lengthAdjust="spacingAndGlyphs">Fasilitas</text>
+<rect x="12" y="1518.4" width="264.7" height="6.7" rx="3.4" fill="#C9CED6"/>
+<rect x="12" y="1544.8" width="122.4" height="6.7" rx="3.4" fill="#C9CED6"/>
+<rect x="12" y="1602" width="351" height="234" rx="22" fill="rgb(240,240,240)" stroke="none" stroke-width="1.4"/>
+<rect x="12" y="1602" width="351" height="234" rx="0" fill="url(#hatch)" stroke="#9CA3AF" stroke-width="1.4"/>
+<rect x="83.8" y="1708" width="207.4" height="22" rx="4" fill="#fff" opacity=".92"/>
+<text x="187.5" y="1723" font-size="11.5" text-anchor="middle" fill="#6B7280" font-weight="600">FOTO: Lapangan Indoor Arena A</text>
+<rect x="16" y="1858.4" width="94.4" height="29.5" rx="14.8" fill="rgb(240,240,240)" stroke="none" stroke-width="1.4"/>
+<text x="29.6" y="1877.1" font-size="12" font-weight="700" fill="#111827" textLength="67.3" lengthAdjust="spacingAndGlyphs">Indoor • AC</text>
+<text x="16" y="1925.2" font-size="23.8" font-weight="700" fill="#111827" textLength="306.8" lengthAdjust="spacingAndGlyphs">Indoor Arena A (Panoramic)</text>
+<rect x="16" y="1950.5" width="333.2" height="6.4" rx="3.2" fill="#C9CED6"/>
+<rect x="16" y="1975.6" width="332" height="6.4" rx="3.2" fill="#C9CED6"/>
+<line x1="16" y1="2014.3" x2="359" y2="2014.3" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="16" y="2052" font-size="15.1" font-weight="700" fill="#111827" textLength="130.8" lengthAdjust="spacingAndGlyphs">Rp 350.000 / jam</text>
+<text x="298.4" y="2051.1" font-size="13.8" font-weight="700" fill="#111827" textLength="40.3" lengthAdjust="spacingAndGlyphs">Detail</text>
+<circle cx="352" cy="2047.1" r="6" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="12" y="2087" width="351" height="234" rx="22" fill="rgb(240,240,240)" stroke="none" stroke-width="1.4"/>
+<rect x="12" y="2087" width="351" height="234" rx="0" fill="url(#hatch)" stroke="#9CA3AF" stroke-width="1.4"/>
+<rect x="83.8" y="2193" width="207.4" height="22" rx="4" fill="#fff" opacity=".92"/>
+<text x="187.5" y="2208" font-size="11.5" text-anchor="middle" fill="#6B7280" font-weight="600">FOTO: Lapangan Indoor Arena B</text>
+<rect x="16" y="2343.4" width="66.3" height="29.5" rx="14.8" fill="rgb(240,240,240)" stroke="none" stroke-width="1.4"/>
+<text x="29.6" y="2362.1" font-size="12" font-weight="700" fill="#111827" textLength="39.1" lengthAdjust="spacingAndGlyphs">Indoor</text>
+<text x="16" y="2410.2" font-size="23.8" font-weight="700" fill="#111827" textLength="306.9" lengthAdjust="spacingAndGlyphs">Indoor Arena B (Club Court)</text>
+<rect x="16" y="2435.5" width="333.2" height="6.4" rx="3.2" fill="#C9CED6"/>
+<rect x="16" y="2460.6" width="340.9" height="6.4" rx="3.2" fill="#C9CED6"/>
+<line x1="16" y1="2499.2" x2="359" y2="2499.2" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="16" y="2536.9" font-size="15.1" font-weight="700" fill="#111827" textLength="132.1" lengthAdjust="spacingAndGlyphs">Rp 300.000 / jam</text>
+<text x="298.4" y="2536.1" font-size="13.8" font-weight="700" fill="#111827" textLength="40.3" lengthAdjust="spacingAndGlyphs">Detail</text>
+<circle cx="352" cy="2532.1" r="6" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="12" y="2572" width="351" height="234" rx="22" fill="rgb(240,240,240)" stroke="none" stroke-width="1.4"/>
+<rect x="12" y="2572" width="351" height="234" rx="0" fill="url(#hatch)" stroke="#9CA3AF" stroke-width="1.4"/>
+<rect x="73.9" y="2678" width="227.2" height="22" rx="4" fill="#fff" opacity=".92"/>
+<text x="187.5" y="2693" font-size="11.5" text-anchor="middle" fill="#6B7280" font-weight="600">FOTO: Lapangan Outdoor Sky Court</text>
+<rect x="16" y="2828.4" width="77.8" height="29.5" rx="14.8" fill="rgb(240,240,240)" stroke="none" stroke-width="1.4"/>
+<text x="29.6" y="2847" font-size="12" font-weight="700" fill="#111827" textLength="50.6" lengthAdjust="spacingAndGlyphs">Outdoor</text>
+<text x="16" y="2895.1" font-size="23.8" font-weight="700" fill="#111827" textLength="201.8" lengthAdjust="spacingAndGlyphs">Outdoor Sky Court</text>
+<rect x="16" y="2920.4" width="290" height="6.4" rx="3.2" fill="#C9CED6"/>
+<rect x="16" y="2945.5" width="334.5" height="6.4" rx="3.2" fill="#C9CED6"/>
+<rect x="16" y="2970.6" width="33" height="6.4" rx="3.2" fill="#C9CED6"/>
+<line x1="16" y1="3009.3" x2="359" y2="3009.3" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="16" y="3047" font-size="15.1" font-weight="700" fill="#111827" textLength="130.5" lengthAdjust="spacingAndGlyphs">Rp 250.000 / jam</text>
+<text x="298.4" y="3046.1" font-size="13.8" font-weight="700" fill="#111827" textLength="40.3" lengthAdjust="spacingAndGlyphs">Detail</text>
+<circle cx="352" cy="3042.1" r="6" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="12" y="3082" width="351" height="234" rx="22" fill="rgb(240,240,240)" stroke="none" stroke-width="1.4"/>
+<rect x="12" y="3082" width="351" height="234" rx="0" fill="url(#hatch)" stroke="#9CA3AF" stroke-width="1.4"/>
+<rect x="77.2" y="3188" width="220.6" height="22" rx="4" fill="#fff" opacity=".92"/>
+<text x="187.5" y="3203" font-size="11.5" text-anchor="middle" fill="#6B7280" font-weight="600">FOTO: Pro Shop dan Rental Raket</text>
+<rect x="16" y="3338.4" width="93.1" height="29.5" rx="14.8" fill="rgb(240,240,240)" stroke="none" stroke-width="1.4"/>
+<text x="29.6" y="3357.1" font-size="12" font-weight="700" fill="#111827" textLength="66" lengthAdjust="spacingAndGlyphs">Equipment</text>
+<text x="16" y="3405.2" font-size="23.8" font-weight="700" fill="#111827" textLength="266.3" lengthAdjust="spacingAndGlyphs">Pro Shop &amp; Rental Raket</text>
+<rect x="16" y="3430.5" width="329.4" height="6.4" rx="3.2" fill="#C9CED6"/>
+<rect x="16" y="3455.6" width="294.3" height="6.4" rx="3.2" fill="#C9CED6"/>
+<line x1="16" y1="3494.2" x2="359" y2="3494.2" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="16" y="3531.9" font-size="15.1" font-weight="700" fill="#111827" textLength="123.7" lengthAdjust="spacingAndGlyphs">Mulai Rp 50.000</text>
+<text x="298.4" y="3531.1" font-size="13.8" font-weight="700" fill="#111827" textLength="40.3" lengthAdjust="spacingAndGlyphs">Detail</text>
+<circle cx="352" cy="3527.1" r="6" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="12" y="3567" width="351" height="234" rx="22" fill="rgb(240,240,240)" stroke="none" stroke-width="1.4"/>
+<rect x="12" y="3567" width="351" height="234" rx="0" fill="url(#hatch)" stroke="#9CA3AF" stroke-width="1.4"/>
+<rect x="54.1" y="3673" width="266.8" height="22" rx="4" fill="#fff" opacity=".92"/>
+<text x="187.5" y="3688" font-size="11.5" text-anchor="middle" fill="#6B7280" font-weight="600">FOTO: Interior cafe dan lounge Pade...</text>
+<rect x="16" y="3823.4" width="118.2" height="29.5" rx="14.8" fill="rgb(240,240,240)" stroke="none" stroke-width="1.4"/>
+<text x="29.6" y="3842.1" font-size="12" font-weight="700" fill="#111827" textLength="91" lengthAdjust="spacingAndGlyphs">Fasilitas Umum</text>
+<text x="16" y="3890.1" font-size="23.8" font-weight="700" fill="#111827" textLength="295.8" lengthAdjust="spacingAndGlyphs">VIP Lounge, Cafe &amp; Shower</text>
+<text x="16" y="3919.9" font-size="23.8" font-weight="700" fill="#111827" textLength="65" lengthAdjust="spacingAndGlyphs">Room</text>
+<rect x="16" y="3945.2" width="301.3" height="6.4" rx="3.2" fill="#C9CED6"/>
+<rect x="16" y="3970.3" width="315.1" height="6.4" rx="3.2" fill="#C9CED6"/>
+<rect x="16" y="3995.4" width="60.9" height="6.4" rx="3.2" fill="#C9CED6"/>
+<line x1="16" y1="4034" x2="359" y2="4034" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="16" y="4071.7" font-size="15.1" font-weight="700" fill="#111827" textLength="152.8" lengthAdjust="spacingAndGlyphs">Gratis untuk Pemain</text>
+<text x="298.4" y="4070.9" font-size="13.8" font-weight="700" fill="#111827" textLength="40.3" lengthAdjust="spacingAndGlyphs">Detail</text>
+<circle cx="352" cy="4066.9" r="6" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="0" y="4154.8" width="375" height="886.7" fill="rgb(240,240,240)" stroke="#D1D5DB"/>
+<text x="12" y="4252" font-size="29.2" font-weight="700" fill="#111827" textLength="325" lengthAdjust="spacingAndGlyphs">Cara Reservasi Lapangan</text>
+<rect x="63.2" y="4299.9" width="289" height="6.6" rx="3.3" fill="#C9CED6"/>
+<rect x="63.2" y="4325.8" width="99.4" height="6.6" rx="3.3" fill="#C9CED6"/>
+<rect x="63.2" y="4374.1" width="279.2" height="6.6" rx="3.3" fill="#C9CED6"/>
+<rect x="63.2" y="4399.9" width="59.4" height="6.6" rx="3.3" fill="#C9CED6"/>
+<rect x="63.2" y="4448.2" width="286.9" height="6.6" rx="3.3" fill="#C9CED6"/>
+<rect x="63.2" y="4474.1" width="102.8" height="6.6" rx="3.3" fill="#C9CED6"/>
+<rect x="63.2" y="4522.3" width="277.2" height="6.6" rx="3.3" fill="#C9CED6"/>
+<rect x="63.2" y="4548.2" width="112.4" height="6.6" rx="3.3" fill="#C9CED6"/>
+<rect x="12" y="4603.3" width="165.5" height="52" rx="26" fill="#B8BEC7" stroke="#4B5563" stroke-width="1.4"/>
+<text x="40.2" y="4634" font-size="14.6" font-weight="700" fill="#111827" textLength="109.1" lengthAdjust="spacingAndGlyphs">Mulai reservasi</text>
+<text x="12" y="4728.5" font-size="29.2" font-weight="700" fill="#111827" textLength="253.1" lengthAdjust="spacingAndGlyphs">Ketentuan Bermain</text>
+<rect x="12" y="4767.2" width="38.4" height="38.4" rx="19.2" fill="rgb(244,244,244)" stroke="none" stroke-width="1.4"/>
+<circle cx="31.2" cy="4786.4" r="7.8" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="66.4" y="4783.1" width="260.5" height="6.5" rx="3.2" fill="#C9CED6"/>
+<rect x="66.4" y="4808.5" width="94.6" height="6.5" rx="3.2" fill="#C9CED6"/>
+<rect x="12" y="4839.4" width="38.4" height="38.4" rx="19.2" fill="rgb(244,244,244)" stroke="none" stroke-width="1.4"/>
+<circle cx="31.2" cy="4858.6" r="7.8" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="66.4" y="4855.4" width="234.2" height="6.5" rx="3.2" fill="#C9CED6"/>
+<rect x="66.4" y="4880.7" width="296.4" height="6.5" rx="3.2" fill="#C9CED6"/>
+<rect x="12" y="4911.7" width="38.4" height="38.4" rx="19.2" fill="rgb(244,244,244)" stroke="none" stroke-width="1.4"/>
+<circle cx="31.2" cy="4930.8" r="7.8" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="66.4" y="4927.6" width="296.3" height="6.5" rx="3.2" fill="#C9CED6"/>
+<rect x="75.3" y="4952.9" width="148.8" height="6.5" rx="3.2" fill="#C9CED6"/>
+<text x="12" y="5140.8" font-size="30.7" font-weight="700" fill="#111827" textLength="316.5" lengthAdjust="spacingAndGlyphs">Pertanyaan yang sering</text>
+<text x="12" y="5174.3" font-size="30.7" font-weight="700" fill="#111827" textLength="118.7" lengthAdjust="spacingAndGlyphs">diajukan</text>
+<line x1="12" y1="5304.5" x2="363" y2="5304.5" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="12" y="5253" font-size="18.4" font-weight="700" fill="#111827" textLength="298.2" lengthAdjust="spacingAndGlyphs">Bagaimana cara membatalkan atau</text>
+<text x="12" y="5276.1" font-size="18.4" font-weight="700" fill="#111827" textLength="159.3" lengthAdjust="spacingAndGlyphs">mengubah jadwal?</text>
+<line x1="12" y1="5396.4" x2="363" y2="5396.4" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="12" y="5344.9" font-size="18.4" font-weight="700" fill="#111827" textLength="314.9" lengthAdjust="spacingAndGlyphs">Apakah saya bisa menyewa raket dan</text>
+<text x="12" y="5367.9" font-size="18.4" font-weight="700" fill="#111827" textLength="45.4" lengthAdjust="spacingAndGlyphs">bola?</text>
+<line x1="12" y1="5465.2" x2="363" y2="5465.2" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="12" y="5436.7" font-size="18.4" font-weight="700" fill="#111827" textLength="266.4" lengthAdjust="spacingAndGlyphs">Sepatu apa yang boleh dipakai?</text>
+<line x1="12" y1="5534" x2="363" y2="5534" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="12" y="5505.5" font-size="18.4" font-weight="700" fill="#111827" textLength="237.4" lengthAdjust="spacingAndGlyphs">Jam berapa lapangan buka?</text>
+<line x1="12" y1="5625.8" x2="363" y2="5625.8" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="12" y="5574.3" font-size="18.4" font-weight="700" fill="#111827" textLength="258" lengthAdjust="spacingAndGlyphs">Fasilitas apa yang gratis untuk</text>
+<text x="12" y="5597.4" font-size="18.4" font-weight="700" fill="#111827" textLength="73" lengthAdjust="spacingAndGlyphs">pemain?</text>
+<line x1="12" y1="5694.7" x2="363" y2="5694.7" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="12" y="5666.2" font-size="18.4" font-weight="700" fill="#111827" textLength="221.2" lengthAdjust="spacingAndGlyphs">Kapan saya harus datang?</text>
+<rect x="0" y="5766.7" width="375" height="845" fill="rgb(240,240,240)" stroke="#D1D5DB"/>
+<text x="12" y="5863.9" font-size="29.2" font-weight="700" fill="#111827" textLength="191.9" lengthAdjust="spacingAndGlyphs">Kunjungi kami</text>
+<rect x="12" y="5902.6" width="41.6" height="41.6" rx="20.8" fill="rgb(244,244,244)" stroke="none" stroke-width="1.4"/>
+<circle cx="32.8" cy="5923.4" r="8.2" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="69.6" y="5938.1" width="290.3" height="6.7" rx="3.4" fill="#C9CED6"/>
+<rect x="69.6" y="5964.5" width="54.5" height="6.7" rx="3.4" fill="#C9CED6"/>
+<text x="69.6" y="5920.5" font-size="15.4" font-weight="700" fill="#111827" textLength="56.2" lengthAdjust="spacingAndGlyphs">Alamat</text>
+<rect x="12" y="6004.1" width="41.6" height="41.6" rx="20.8" fill="rgb(244,244,244)" stroke="none" stroke-width="1.4"/>
+<circle cx="32.8" cy="6024.9" r="8.2" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+<text x="69.6" y="6048.4" font-size="15.4" font-weight="500" fill="#4B5563" textLength="219.3" lengthAdjust="spacingAndGlyphs">Setiap hari 07.00 - 23.00 WIB</text>
+<text x="69.6" y="6022" font-size="15.4" font-weight="700" fill="#111827" textLength="75.5" lengthAdjust="spacingAndGlyphs">Jam buka</text>
+<rect x="12" y="6095.3" width="208" height="52" rx="26" fill="#B8BEC7" stroke="#4B5563" stroke-width="1.4"/>
+<text x="40.2" y="6126" font-size="14.6" font-weight="700" fill="#111827" textLength="151.7" lengthAdjust="spacingAndGlyphs">Buka di Google Maps</text>
+<rect x="12" y="6171.3" width="351" height="368.4" rx="22" fill="url(#hatch)" stroke="#9CA3AF" stroke-width="1.4"/>
+<path d="M187.5 6373.5c-12-14-18-22-18-32a18 18 0 1 1 36 0c0 10-6 18-18 32z" fill="#fff" stroke="#6B7280" stroke-width="1.6"/><circle cx="187.5" cy="6341.5" r="6" fill="none" stroke="#6B7280" stroke-width="1.6"/>
+<text x="187.5" y="6397.5" font-size="12" text-anchor="middle" fill="#6B7280" font-weight="600">PETA: Google Maps (iframe)</text>
+<rect x="0" y="6611.7" width="375" height="631.6" fill="rgb(199,199,199)" stroke="#D1D5DB"/>
+<text x="31.6" y="6702.9" font-size="29.2" font-weight="700" fill="#111827" textLength="118.1" lengthAdjust="spacingAndGlyphs">PADEL</text>
+<rect x="12" y="6687.8" width="10" height="10" rx="5" fill="rgb(236,236,236)" stroke="none" stroke-width="1.4"/>
+<text x="159.3" y="6702.9" font-size="29.2" font-weight="700" fill="#111827" textLength="101.8" lengthAdjust="spacingAndGlyphs">MATE</text>
+<rect x="12" y="6742.7" width="340.3" height="6.2" rx="3.1" fill="#C9CED6"/>
+<rect x="12" y="6767.3" width="347.1" height="6.2" rx="3.1" fill="#C9CED6"/>
+<rect x="12" y="6791.8" width="56.8" height="6.2" rx="3.1" fill="#C9CED6"/>
+<text x="12" y="6847.4" font-size="16.9" font-weight="700" fill="#111827" textLength="60.9" lengthAdjust="spacingAndGlyphs">Jelajahi</text>
+<text x="12" y="6887.1" font-size="14.3" font-weight="500" fill="#4B5563" textLength="57" lengthAdjust="spacingAndGlyphs">Beranda</text>
+<text x="12" y="6920.5" font-size="14.3" font-weight="500" fill="#4B5563" textLength="140.4" lengthAdjust="spacingAndGlyphs">Lapangan &amp; Fasilitas</text>
+<text x="12" y="6953.8" font-size="14.3" font-weight="500" fill="#4B5563" textLength="82.4" lengthAdjust="spacingAndGlyphs">Aturan Main</text>
+<text x="12" y="6987.1" font-size="14.3" font-weight="500" fill="#4B5563" textLength="27.7" lengthAdjust="spacingAndGlyphs">FAQ</text>
+<text x="12" y="7020.5" font-size="14.3" font-weight="500" fill="#4B5563" textLength="64.8" lengthAdjust="spacingAndGlyphs">Reservasi</text>
+<text x="199.5" y="6847.4" font-size="16.9" font-weight="700" fill="#111827" textLength="115.7" lengthAdjust="spacingAndGlyphs">Kunjungi kami</text>
+<rect x="199.5" y="6879" width="140.4" height="6.2" rx="3.1" fill="#C9CED6"/>
+<rect x="199.5" y="6903.5" width="125.6" height="6.2" rx="3.1" fill="#C9CED6"/>
+<rect x="199.5" y="6928.1" width="50.7" height="6.2" rx="3.1" fill="#C9CED6"/>
+<rect x="199.5" y="6961.4" width="152.8" height="6.2" rx="3.1" fill="#C9CED6"/>
+<rect x="199.5" y="6985.9" width="82.9" height="6.2" rx="3.1" fill="#C9CED6"/>
+<line x1="12" y1="7084" x2="363" y2="7084" stroke="#D1D5DB" stroke-width="1.2"/>
+<rect x="12" y="7116.8" width="329.3" height="5.4" rx="2.7" fill="#C9CED6"/>
+<rect x="12" y="7137.9" width="87.3" height="5.4" rx="2.7" fill="#C9CED6"/>
+<text x="12" y="7166" font-size="12.3" font-weight="500" fill="#4B5563" textLength="29" lengthAdjust="spacingAndGlyphs">Foto:</text>
+<text x="126.8" y="7166" font-size="12.3" font-weight="500" fill="#4B5563" textLength="2.4" lengthAdjust="spacingAndGlyphs">,</text>
+<text x="186.9" y="7166" font-size="12.3" font-weight="500" fill="#4B5563" textLength="28.1" lengthAdjust="spacingAndGlyphs">, dan</text>
+<text x="267.7" y="7166" font-size="12.3" font-weight="500" fill="#4B5563" textLength="2.4" lengthAdjust="spacingAndGlyphs">,</text>
+<rect x="354" y="7159" width="2.9" height="5.4" rx="2.7" fill="#C9CED6"/>
+<rect x="12" y="7180.1" width="87.1" height="5.4" rx="2.7" fill="#C9CED6"/>
+<text x="212.4" y="7187.1" font-size="12.3" font-weight="500" fill="#4B5563" textLength="3.9" lengthAdjust="spacingAndGlyphs">(</text>
+<rect x="273.9" y="7180.1" width="51.2" height="5.4" rx="2.7" fill="#C9CED6"/>
+<rect x="12" y="7201.2" width="168.6" height="5.4" rx="2.7" fill="#C9CED6"/>
+<text x="44.5" y="7166" font-size="12.3" font-weight="500" fill="#4B5563" textLength="82.3" lengthAdjust="spacingAndGlyphs">Pi.1415926535</text>
+<text x="132.6" y="7166" font-size="12.3" font-weight="500" fill="#4B5563" textLength="54.4" lengthAdjust="spacingAndGlyphs">Acabashi</text>
+<text x="218.5" y="7166" font-size="12.3" font-weight="500" fill="#4B5563" textLength="49.2" lengthAdjust="spacingAndGlyphs">Laurix67</text>
+<text x="273.5" y="7166" font-size="12.3" font-weight="500" fill="#4B5563" textLength="80.5" lengthAdjust="spacingAndGlyphs">CC BY-SA 4.0</text>
+<text x="102.6" y="7187.1" font-size="12.3" font-weight="500" fill="#4B5563" textLength="106.4" lengthAdjust="spacingAndGlyphs">Anton Gustafsson</text>
+<text x="216.3" y="7187.1" font-size="12.3" font-weight="500" fill="#4B5563" textLength="57.5" lengthAdjust="spacingAndGlyphs">CC BY 2.0</text>
+</g>
+<rect x="0.5" y="64.5" width="374" height="7242" fill="none" stroke="#9CA3AF"/>
+</svg>

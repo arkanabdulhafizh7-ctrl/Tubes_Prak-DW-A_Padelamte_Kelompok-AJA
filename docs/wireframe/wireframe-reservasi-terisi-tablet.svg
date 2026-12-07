@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="2700" viewBox="0 0 768 2700" font-family="Inter,'Helvetica Neue',Arial,sans-serif">
+<title>Wireframe - Reservasi - formulir terisi + ringkasan harga - Tablet 768 px</title>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#F3F4F6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#CBD0D6" stroke-width="1.6"/></pattern></defs>
+<rect width="768" height="64" fill="#111827"/>
+<text x="16" y="28" font-size="16" font-weight="700" fill="#fff">PadelMate - Wireframe</text>
+<text x="16" y="49" font-size="13" fill="#9CA3AF">Reservasi - formulir terisi + ringkasan harga | Tablet 768 px</text>
+<rect x="368" y="22" width="22" height="20" rx="3" fill="url(#hatch)" stroke="#9CA3AF"/><text x="398" y="37" font-size="12" fill="#D1D5DB">foto</text>
+<rect x="448" y="29" width="30" height="6" rx="3" fill="#9CA3AF"/><text x="486" y="37" font-size="12" fill="#D1D5DB">paragraf</text>
+<rect x="563" y="22" width="30" height="20" rx="10" fill="#B8BEC7" stroke="#4B5563"/><text x="601" y="37" font-size="12" fill="#D1D5DB">tombol</text>
+<rect x="668" y="22" width="30" height="20" rx="4" fill="#fff" stroke="#9CA3AF"/><text x="706" y="37" font-size="12" fill="#D1D5DB">input</text>
+<g transform="translate(0 64)">
+<rect width="768" height="2636" fill="#FFFFFF"/>
+<rect x="0" y="0" width="768" height="78.3" fill="rgb(199,199,199)" stroke="#D1D5DB"/>
+<text x="55.6" y="47.2" font-size="24.6" font-weight="700" fill="#111827" textLength="99.5" lengthAdjust="spacingAndGlyphs">PADEL</text>
+<rect x="36" y="34.2" width="10" height="10" rx="5" fill="rgb(236,236,236)" stroke="none" stroke-width="1.4"/>
+<text x="164.7" y="47.2" font-size="24.6" font-weight="700" fill="#111827" textLength="85.8" lengthAdjust="spacingAndGlyphs">MATE</text>
+<rect x="677.6" y="16" width="54.4" height="46.4" rx="23.2" fill="#fff" stroke="#6B7280" stroke-width="1.4"/>
+<line x1="696.8" y1="33.2" x2="712.8" y2="33.2" stroke="#374151" stroke-width="2" stroke-linecap="round"/>
+<line x1="696.8" y1="39.2" x2="712.8" y2="39.2" stroke="#374151" stroke-width="2" stroke-linecap="round"/>
+<line x1="696.8" y1="45.2" x2="712.8" y2="45.2" stroke="#374151" stroke-width="2" stroke-linecap="round"/>
+<rect x="0" y="78.3" width="768" height="280.3" fill="rgb(199,199,199)" stroke="#D1D5DB"/>
+<text x="36" y="131.4" font-size="13.8" font-weight="500" fill="#4B5563" textLength="148" lengthAdjust="spacingAndGlyphs">← Kembali ke beranda</text>
+<text x="36" y="194.7" font-size="36.9" font-weight="700" fill="#111827" textLength="326.1" lengthAdjust="spacingAndGlyphs">Reservasi Lapangan</text>
+<rect x="36" y="221.4" width="473.2" height="6.7" rx="3.4" fill="#C9CED6"/>
+<text x="79.2" y="290.6" font-size="13.8" font-weight="500" fill="#4B5563" textLength="72.6" lengthAdjust="spacingAndGlyphs">Pilih jadwal</text>
+<rect x="36" y="270.6" width="32" height="32" rx="16" fill="rgb(236,236,236)" stroke="#9CA3AF" stroke-width="1.4"/>
+<text x="230.2" y="290.6" font-size="13.8" font-weight="500" fill="#4B5563" textLength="48" lengthAdjust="spacingAndGlyphs">Isi data</text>
+<rect x="187" y="270.6" width="32" height="32" rx="16" fill="rgb(236,236,236)" stroke="#9CA3AF" stroke-width="1.4"/>
+<text x="356.5" y="290.6" font-size="13.8" font-weight="500" fill="#4B5563" textLength="69.4" lengthAdjust="spacingAndGlyphs">Konfirmasi</text>
+<rect x="313.3" y="270.6" width="32" height="32" rx="16" fill="#fff" stroke="#9CA3AF" stroke-width="1.4"/>
+<text x="325.3" y="290.6" font-size="13.8" font-weight="500" fill="#4B5563" textLength="8" lengthAdjust="spacingAndGlyphs">3</text>
+<rect x="0" y="358.6" width="768" height="1730.5" fill="rgb(240,240,240)" stroke="#D1D5DB"/>
+<rect x="36" y="398.6" width="696" height="1056.4" rx="28" fill="rgb(244,244,244)" stroke="#9CA3AF" stroke-width="1.4"/>
+<text x="85" y="470.7" font-size="26.1" font-weight="700" fill="#111827" textLength="341.2" lengthAdjust="spacingAndGlyphs">Formulir Reservasi Lapangan</text>
+<text x="85" y="499.5" font-size="14.1" font-weight="500" fill="#4B5563" textLength="192.5" lengthAdjust="spacingAndGlyphs">Kolom bertanda * wajib diisi.</text>
+<text x="85" y="556.9" font-size="12.9" font-weight="700" fill="#111827" textLength="103.5" lengthAdjust="spacingAndGlyphs">Pilih Lapangan *</text>
+<rect x="85" y="571.2" width="338.8" height="50.6" rx="12" fill="#fff" stroke="#9CA3AF" stroke-width="1.4"/>
+<path d="M397.8 593.5l6 6 6-6" fill="none" stroke="#6B7280" stroke-width="1.6"/>
+<text x="99" y="601.9" font-size="14.6" fill="#374151" textLength="247.6" lengthAdjust="spacingAndGlyphs">Indoor Arena A (Rp 350.000/jam)</text>
+<text x="447.8" y="556.9" font-size="12.9" font-weight="700" fill="#111827" textLength="116.5" lengthAdjust="spacingAndGlyphs">Tanggal Bermain *</text>
+<rect x="447.8" y="571.2" width="235.2" height="50.6" rx="12" fill="#fff" stroke="#9CA3AF" stroke-width="1.4"/>
+<text x="461.8" y="601.9" font-size="14.6" fill="#374151" textLength="79.9" lengthAdjust="spacingAndGlyphs">2026-11-28</text>
+<text x="85" y="660.8" font-size="12.9" font-weight="700" fill="#111827" textLength="108.2" lengthAdjust="spacingAndGlyphs">Durasi Bermain *</text>
+<rect x="85" y="675.2" width="84.5" height="45.5" rx="22.7" fill="rgb(242,242,242)" stroke="#9CA3AF" stroke-width="1.4"/>
+<text x="108.4" y="702.7" font-size="14.1" font-weight="700" fill="#111827" textLength="37.7" lengthAdjust="spacingAndGlyphs">1 Jam</text>
+<rect x="179.1" y="675.2" width="88.1" height="45.5" rx="22.7" fill="rgb(199,199,199)" stroke="#9CA3AF" stroke-width="1.4"/>
+<text x="202.5" y="702.7" font-size="14.1" font-weight="700" fill="#111827" textLength="41.4" lengthAdjust="spacingAndGlyphs">2 Jam</text>
+<rect x="276.8" y="675.2" width="88.4" height="45.5" rx="22.7" fill="rgb(242,242,242)" stroke="#9CA3AF" stroke-width="1.4"/>
+<text x="300.2" y="702.7" font-size="14.1" font-weight="700" fill="#111827" textLength="41.6" lengthAdjust="spacingAndGlyphs">3 Jam</text>
+<text x="85" y="759.7" font-size="12.9" font-weight="700" fill="#111827" textLength="75.2" lengthAdjust="spacingAndGlyphs">Jam Mulai *</text>
+<text x="500.4" y="760.4" font-size="12" font-weight="500" fill="#4B5563" textLength="48.6" lengthAdjust="spacingAndGlyphs">Tersedia</text>
+<text x="583.4" y="760.4" font-size="12" font-weight="500" fill="#4B5563" textLength="29.9" lengthAdjust="spacingAndGlyphs">Terisi</text>
+<text x="647.8" y="760.4" font-size="12" font-weight="500" fill="#4B5563" textLength="35.3" lengthAdjust="spacingAndGlyphs">Dipilih</text>
+<rect x="482" y="750.5" width="12" height="12" rx="4" fill="rgb(242,242,242)" stroke="#9CA3AF" stroke-width="1.4"/>
+<rect x="565" y="750.5" width="12" height="12" rx="4" fill="#fff" stroke="#9CA3AF" stroke-width="1.4"/>
+<rect x="629.4" y="750.5" width="12" height="12" rx="4" fill="rgb(199,199,199)" stroke="#9CA3AF" stroke-width="1.4"/>
+<rect x="85" y="772.8" width="91.7" height="63.4" rx="12" fill="#9CA3AF" stroke="#374151" stroke-width="1.4"/>
+<text x="111" y="799.3" font-size="13.8" font-weight="700" fill="#111827" textLength="39.7" lengthAdjust="spacingAndGlyphs">07.00</text>
+<text x="108.5" y="820" font-size="10.8" font-weight="500" fill="#4B5563" textLength="44.7" lengthAdjust="spacingAndGlyphs">Tersedia</text>
+<rect x="186.3" y="774.8" width="91.7" height="63.4" rx="12" fill="rgb(240,240,240)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="211.1" y="801.3" font-size="13.8" font-weight="700" fill="#111827" textLength="42" lengthAdjust="spacingAndGlyphs">08.00</text>
+<text x="209.7" y="822" font-size="10.8" font-weight="500" fill="#4B5563" textLength="44.7" lengthAdjust="spacingAndGlyphs">Tersedia</text>
+<rect x="287.5" y="774.8" width="91.7" height="63.4" rx="12" fill="rgb(242,242,242)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="312.5" y="801.3" font-size="13.8" font-weight="700" fill="#111827" textLength="41.6" lengthAdjust="spacingAndGlyphs">09.00</text>
+<text x="311" y="822" font-size="10.8" font-weight="500" fill="#4B5563" textLength="44.7" lengthAdjust="spacingAndGlyphs">Tersedia</text>
+<rect x="388.8" y="774.8" width="91.7" height="63.4" rx="12" fill="rgb(242,242,242)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="415.9" y="801.3" font-size="13.8" font-weight="700" fill="#111827" textLength="37.4" lengthAdjust="spacingAndGlyphs">10.00</text>
+<text x="412.3" y="822" font-size="10.8" font-weight="500" fill="#4B5563" textLength="44.7" lengthAdjust="spacingAndGlyphs">Tersedia</text>
+<rect x="490.1" y="774.8" width="91.7" height="63.4" rx="12" fill="url(#hatch)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="519.4" y="801.3" font-size="13.8" font-weight="700" fill="#111827" textLength="32.9" lengthAdjust="spacingAndGlyphs">11.00</text>
+<text x="517.4" y="822" font-size="10.8" font-weight="500" fill="#4B5563" textLength="37" lengthAdjust="spacingAndGlyphs">Kurang</text>
+<rect x="591.3" y="774.8" width="91.7" height="63.4" rx="12" fill="url(#hatch)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="619" y="801.3" font-size="13.8" font-weight="700" fill="#111827" textLength="36.2" lengthAdjust="spacingAndGlyphs">12.00</text>
+<text x="623.3" y="822" font-size="10.8" font-weight="500" fill="#4B5563" textLength="27.7" lengthAdjust="spacingAndGlyphs">Terisi</text>
+<rect x="85" y="847.9" width="91.7" height="63.4" rx="12" fill="url(#hatch)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="112.6" y="874.3" font-size="13.8" font-weight="700" fill="#111827" textLength="36.5" lengthAdjust="spacingAndGlyphs">13.00</text>
+<text x="112.3" y="895" font-size="10.8" font-weight="500" fill="#4B5563" textLength="37" lengthAdjust="spacingAndGlyphs">Kurang</text>
+<rect x="186.3" y="847.9" width="91.7" height="63.4" rx="12" fill="url(#hatch)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="213.5" y="874.3" font-size="13.8" font-weight="700" fill="#111827" textLength="37.1" lengthAdjust="spacingAndGlyphs">14.00</text>
+<text x="218.2" y="895" font-size="10.8" font-weight="500" fill="#4B5563" textLength="27.7" lengthAdjust="spacingAndGlyphs">Terisi</text>
+<rect x="287.5" y="847.9" width="91.7" height="63.4" rx="12" fill="url(#hatch)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="315" y="874.3" font-size="13.8" font-weight="700" fill="#111827" textLength="36.8" lengthAdjust="spacingAndGlyphs">15.00</text>
+<text x="319.5" y="895" font-size="10.8" font-weight="500" fill="#4B5563" textLength="27.7" lengthAdjust="spacingAndGlyphs">Terisi</text>
+<rect x="388.8" y="847.9" width="91.7" height="63.4" rx="12" fill="rgb(242,242,242)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="416.4" y="874.3" font-size="13.8" font-weight="700" fill="#111827" textLength="36.5" lengthAdjust="spacingAndGlyphs">16.00</text>
+<text x="412.3" y="895" font-size="10.8" font-weight="500" fill="#4B5563" textLength="44.7" lengthAdjust="spacingAndGlyphs">Tersedia</text>
+<rect x="490.1" y="847.9" width="91.7" height="63.4" rx="12" fill="url(#hatch)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="518.5" y="874.3" font-size="13.8" font-weight="700" fill="#111827" textLength="34.8" lengthAdjust="spacingAndGlyphs">17.00</text>
+<text x="517.4" y="895" font-size="10.8" font-weight="500" fill="#4B5563" textLength="37" lengthAdjust="spacingAndGlyphs">Kurang</text>
+<rect x="591.3" y="847.9" width="91.7" height="63.4" rx="12" fill="url(#hatch)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="618.7" y="874.3" font-size="13.8" font-weight="700" fill="#111827" textLength="36.9" lengthAdjust="spacingAndGlyphs">18.00</text>
+<text x="623.3" y="895" font-size="10.8" font-weight="500" fill="#4B5563" textLength="27.7" lengthAdjust="spacingAndGlyphs">Terisi</text>
+<rect x="85" y="920.9" width="91.7" height="63.4" rx="12" fill="rgb(242,242,242)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="112.5" y="947.3" font-size="13.8" font-weight="700" fill="#111827" textLength="36.6" lengthAdjust="spacingAndGlyphs">19.00</text>
+<text x="108.5" y="968" font-size="10.8" font-weight="500" fill="#4B5563" textLength="44.7" lengthAdjust="spacingAndGlyphs">Tersedia</text>
+<rect x="186.3" y="920.9" width="91.7" height="63.4" rx="12" fill="url(#hatch)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="211.8" y="947.3" font-size="13.8" font-weight="700" fill="#111827" textLength="40.6" lengthAdjust="spacingAndGlyphs">20.00</text>
+<text x="213.6" y="968" font-size="10.8" font-weight="500" fill="#4B5563" textLength="37" lengthAdjust="spacingAndGlyphs">Kurang</text>
+<rect x="287.5" y="920.9" width="91.7" height="63.4" rx="12" fill="url(#hatch)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="315.3" y="947.3" font-size="13.8" font-weight="700" fill="#111827" textLength="36.2" lengthAdjust="spacingAndGlyphs">21.00</text>
+<text x="319.5" y="968" font-size="10.8" font-weight="500" fill="#4B5563" textLength="27.7" lengthAdjust="spacingAndGlyphs">Terisi</text>
+<rect x="388.8" y="920.9" width="91.7" height="63.4" rx="12" fill="url(#hatch)" stroke="#6B7280" stroke-width="1.4"/>
+<text x="414.9" y="947.3" font-size="13.8" font-weight="700" fill="#111827" textLength="39.5" lengthAdjust="spacingAndGlyphs">22.00</text>
+<text x="416.1" y="968" font-size="10.8" font-weight="500" fill="#4B5563" textLength="37" lengthAdjust="spacingAndGlyphs">Kurang</text>
+<text x="85" y="1010.3" font-size="12.3" font-weight="500" fill="#4B5563" textLength="327.9" lengthAdjust="spacingAndGlyphs">Jadwal contoh untuk demo, belum terhubung ke server.</text>
+<line x1="85" y1="1047" x2="683" y2="1047" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="85" y="1096.4" font-size="12.9" font-weight="700" fill="#111827" textLength="105.6" lengthAdjust="spacingAndGlyphs">Nama Lengkap *</text>
+<rect x="85" y="1110.8" width="287" height="50.6" rx="12" fill="#fff" stroke="#9CA3AF" stroke-width="1.4"/>
+<text x="99" y="1141.5" font-size="14.6" fill="#374151" textLength="95.8" lengthAdjust="spacingAndGlyphs">Farid Zhahir</text>
+<text x="396" y="1096.4" font-size="12.9" font-weight="700" fill="#111827" textLength="94.5" lengthAdjust="spacingAndGlyphs">Alamat Email *</text>
+<rect x="396" y="1110.8" width="287" height="50.6" rx="12" fill="#fff" stroke="#9CA3AF" stroke-width="1.4"/>
+<text x="410" y="1141.5" font-size="14.6" fill="#374151" textLength="119.8" lengthAdjust="spacingAndGlyphs">farid@email.com</text>
+<text x="85" y="1203.4" font-size="12.9" font-weight="700" fill="#111827" textLength="193.2" lengthAdjust="spacingAndGlyphs">Catatan Tambahan (Opsional)</text>
+<rect x="85" y="1217.8" width="598" height="96.7" rx="12" fill="#fff" stroke="#9CA3AF" stroke-width="1.4"/>
+<text x="99" y="1245.1" font-size="14.6" fill="#374151" textLength="295.5" lengthAdjust="spacingAndGlyphs">Sewa 2 raket tambahan &amp; 1 tabung bola</text>
+<rect x="85" y="1346.4" width="598" height="59.6" rx="29.8" fill="#B8BEC7" stroke="#4B5563" stroke-width="1.4"/>
+<text x="267.2" y="1381.1" font-size="15.4" font-weight="700" fill="#111827" textLength="233.6" lengthAdjust="spacingAndGlyphs">Konfirmasi Reservasi Sekarang</text>
+<rect x="36" y="1479" width="696" height="538" rx="28" fill="rgb(199,199,199)" stroke="none" stroke-width="1.4"/>
+<text x="68" y="1535.2" font-size="27.6" font-weight="700" fill="#111827" textLength="129" lengthAdjust="spacingAndGlyphs">Ringkasan</text>
+<line x1="68" y1="1608.1" x2="700" y2="1608.1" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="68" y="1588.6" font-size="14.1" font-weight="700" fill="#111827" textLength="66.1" lengthAdjust="spacingAndGlyphs">Lapangan</text>
+<text x="594.7" y="1588.6" font-size="14.1" font-weight="700" fill="#111827" textLength="105.3" lengthAdjust="spacingAndGlyphs">Indoor Arena A</text>
+<line x1="68" y1="1655.8" x2="700" y2="1655.8" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="68" y="1636.2" font-size="14.1" font-weight="700" fill="#111827" textLength="51.3" lengthAdjust="spacingAndGlyphs">Tanggal</text>
+<text x="517.1" y="1636.2" font-size="14.1" font-weight="700" fill="#111827" textLength="182.9" lengthAdjust="spacingAndGlyphs">Sabtu, 28 November 2026</text>
+<line x1="68" y1="1703.4" x2="700" y2="1703.4" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="68" y="1683.9" font-size="14.1" font-weight="700" fill="#111827" textLength="28.5" lengthAdjust="spacingAndGlyphs">Jam</text>
+<text x="601.2" y="1683.9" font-size="14.1" font-weight="700" fill="#111827" textLength="98.8" lengthAdjust="spacingAndGlyphs">07.00 - 09.00</text>
+<line x1="68" y1="1751.1" x2="700" y2="1751.1" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="68" y="1731.6" font-size="14.1" font-weight="700" fill="#111827" textLength="42.9" lengthAdjust="spacingAndGlyphs">Durasi</text>
+<text x="661.9" y="1731.6" font-size="14.1" font-weight="700" fill="#111827" textLength="38.1" lengthAdjust="spacingAndGlyphs">2 jam</text>
+<line x1="68" y1="1798.7" x2="700" y2="1798.7" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="68" y="1779.2" font-size="14.1" font-weight="700" fill="#111827" textLength="77.8" lengthAdjust="spacingAndGlyphs">Harga / jam</text>
+<text x="616.4" y="1779.2" font-size="14.1" font-weight="700" fill="#111827" textLength="83.6" lengthAdjust="spacingAndGlyphs">Rp 350.000</text>
+<line x1="68" y1="1846.4" x2="700" y2="1846.4" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="68" y="1826.9" font-size="14.1" font-weight="700" fill="#111827" textLength="174.7" lengthAdjust="spacingAndGlyphs">Promo member baru 20%</text>
+<text x="607.9" y="1826.9" font-size="14.1" font-weight="700" fill="#111827" textLength="92.1" lengthAdjust="spacingAndGlyphs">- Rp 140.000</text>
+<text x="68" y="1904.5" font-size="15.4" font-weight="500" fill="#4B5563" textLength="35.2" lengthAdjust="spacingAndGlyphs">Total</text>
+<text x="512.3" y="1905.9" font-size="33.8" font-weight="700" fill="#111827" textLength="187.7" lengthAdjust="spacingAndGlyphs">Rp 560.000</text>
+<rect x="68" y="1950.7" width="617.4" height="5.4" rx="2.7" fill="#C9CED6"/>
+<rect x="68" y="1971.8" width="154.1" height="5.4" rx="2.7" fill="#C9CED6"/>
+<rect x="0" y="2089.1" width="768" height="547.2" fill="rgb(199,199,199)" stroke="#D1D5DB"/>
+<text x="55.6" y="2180.3" font-size="29.2" font-weight="700" fill="#111827" textLength="118.1" lengthAdjust="spacingAndGlyphs">PADEL</text>
+<rect x="36" y="2165.1" width="10" height="10" rx="5" fill="rgb(236,236,236)" stroke="none" stroke-width="1.4"/>
+<text x="183.3" y="2180.3" font-size="29.2" font-weight="700" fill="#111827" textLength="101.8" lengthAdjust="spacingAndGlyphs">MATE</text>
+<rect x="36" y="2220.1" width="340.3" height="6.2" rx="3.1" fill="#C9CED6"/>
+<rect x="36" y="2244.6" width="347.1" height="6.2" rx="3.1" fill="#C9CED6"/>
+<rect x="36" y="2269.2" width="56.8" height="6.2" rx="3.1" fill="#C9CED6"/>
+<text x="36" y="2324.7" font-size="16.9" font-weight="700" fill="#111827" textLength="60.9" lengthAdjust="spacingAndGlyphs">Jelajahi</text>
+<text x="36" y="2364.5" font-size="14.3" font-weight="500" fill="#4B5563" textLength="57" lengthAdjust="spacingAndGlyphs">Beranda</text>
+<text x="36" y="2397.8" font-size="14.3" font-weight="500" fill="#4B5563" textLength="140.4" lengthAdjust="spacingAndGlyphs">Lapangan &amp; Fasilitas</text>
+<text x="36" y="2431.2" font-size="14.3" font-weight="500" fill="#4B5563" textLength="82.4" lengthAdjust="spacingAndGlyphs">Aturan Main</text>
+<text x="36" y="2464.5" font-size="14.3" font-weight="500" fill="#4B5563" textLength="27.7" lengthAdjust="spacingAndGlyphs">FAQ</text>
+<text x="36" y="2497.8" font-size="14.3" font-weight="500" fill="#4B5563" textLength="64.8" lengthAdjust="spacingAndGlyphs">Reservasi</text>
+<text x="396" y="2324.7" font-size="16.9" font-weight="700" fill="#111827" textLength="115.7" lengthAdjust="spacingAndGlyphs">Kunjungi kami</text>
+<text x="396" y="2364.5" font-size="14.3" font-weight="500" fill="#4B5563" textLength="324.7" lengthAdjust="spacingAndGlyphs">Jl. Srengseng Sawah, Jagakarsa, Jakarta Selatan</text>
+<text x="396" y="2397.8" font-size="14.3" font-weight="500" fill="#4B5563" textLength="239.6" lengthAdjust="spacingAndGlyphs">Buka setiap hari 07.00 - 23.00 WIB</text>
+<line x1="36" y1="2561.4" x2="732" y2="2561.4" stroke="#D1D5DB" stroke-width="1.2"/>
+<rect x="36" y="2594.2" width="420" height="5.4" rx="2.7" fill="#C9CED6"/>
+</g>
+<rect x="0.5" y="64.5" width="767" height="2635" fill="none" stroke="#9CA3AF"/>
+</svg>
