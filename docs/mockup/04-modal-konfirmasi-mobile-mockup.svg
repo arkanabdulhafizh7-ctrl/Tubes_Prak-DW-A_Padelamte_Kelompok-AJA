@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390" height="844" viewBox="0 0 390 844">
+<defs></defs>
+<g id="Latar-Halaman">
+<rect x="0.0" y="0.0" width="390.0" height="844.0" fill="#F7F3EA"/>
+<rect x="0.0" y="0.0" width="390.0" height="68.0" fill="#16302A"/>
+<circle cx="25.0" cy="34.0" r="9" fill="#C9E26E" fill-opacity="0.18"/>
+<circle cx="25.0" cy="34.0" r="5" fill="#C9E26E"/>
+<text x="42.0" y="40.0" font-family="Fraunces, Georgia, serif" font-size="22" font-weight="400" fill="#F7F3EA" letter-spacing="3">PADEL<tspan fill="#CDB88A">MATE</tspan></text>
+<rect x="0.0" y="68.0" width="390.0" height="220.0" fill="#16302A"/>
+</g>
+<g id="Overlay">
+<rect x="0.0" y="0.0" width="390.0" height="844.0" fill="#0E1B17" fill-opacity="0.62"/>
+<rect x="16.0" y="252.0" width="358.0" height="340.0" rx="24.0" fill="#FCFAF5" stroke="#16302A" stroke-width="1" stroke-opacity="0.12"/>
+<text x="40.0" y="295.7" font-family="Fraunces, Georgia, serif" font-size="24" font-weight="400" fill="#16302A" letter-spacing="-0.3">Konfirmasi Reservasi Anda?</text>
+<text x="40.0" y="345.2" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="400" fill="#66726C">Pastikan pilihan lapangan, tanggal,</text>
+<text x="40.0" y="369.9" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="400" fill="#66726C">jam mulai, dan data diri pada formulir</text>
+<text x="40.0" y="394.7" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="400" fill="#66726C">sudah sesuai sebelum melanjutkan.</text>
+<rect x="40.0" y="460.0" width="310.0" height="48.0" rx="24.0" fill="#16302A"/>
+<text x="195.0" y="487.6" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="600" fill="#F7F3EA" text-anchor="middle">Ya, konfirmasi</text>
+<rect x="40.0" y="520.0" width="310.0" height="48.0" rx="24.0" fill="none" stroke="#16302A" stroke-width="1" stroke-opacity="0.35"/>
+<text x="195.0" y="547.6" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="600" fill="#16302A" text-anchor="middle">Ubah data</text>
+</g>
+</svg>

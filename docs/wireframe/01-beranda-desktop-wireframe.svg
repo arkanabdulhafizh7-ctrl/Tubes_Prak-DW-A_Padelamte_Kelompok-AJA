@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="4499" viewBox="0 0 1440 4499">
+<defs></defs>
+<rect width="1440" height="4499" fill="#FFFFFF" id="Page-BG"/>
+<g id="Navbar">
+<rect x="0.0" y="0.0" width="1440.0" height="76.0" fill="#D6D6D6" id="Navbar-BG"/>
+<circle cx="159.0" cy="38.0" r="9" fill="#888888" fill-opacity="0.18"/>
+<circle cx="159.0" cy="38.0" r="5" fill="#888888"/>
+<text x="176.0" y="45.0" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" fill="#1A1A1A" letter-spacing="3">PADEL<tspan fill="#555555">MATE</tspan></text>
+<rect x="1095.8" y="17.0" width="194.2" height="42.0" rx="21.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="1192.9" y="41.6" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1A1A1A" text-anchor="middle">Reservasi Sekarang</text>
+<circle cx="1060.8" cy="38.0" r="19" fill="none" stroke="#9A9A9A" stroke-width="1"/>
+<circle cx="1060.8" cy="38.0" r="5" fill="none" stroke="#1A1A1A" stroke-width="1.5"/>
+<line x1="1068.8" y1="38.0" x2="1071.3" y2="38.0" stroke="#1A1A1A" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="1066.5" y1="43.7" x2="1068.3" y2="45.4" stroke="#1A1A1A" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="1060.8" y1="46.0" x2="1060.8" y2="48.5" stroke="#1A1A1A" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="1055.2" y1="43.7" x2="1053.4" y2="45.4" stroke="#1A1A1A" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="1052.8" y1="38.0" x2="1050.3" y2="38.0" stroke="#1A1A1A" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="1055.2" y1="32.3" x2="1053.4" y2="30.6" stroke="#1A1A1A" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="1060.8" y1="30.0" x2="1060.8" y2="27.5" stroke="#1A1A1A" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="1066.5" y1="32.3" x2="1068.3" y2="30.6" stroke="#1A1A1A" stroke-width="1.4" stroke-linecap="round"/>
+<text x="971.7" y="41.9" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#444444">Lokasi</text>
+<text x="916.7" y="41.9" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#444444">FAQ</text>
+<text x="800.1" y="41.9" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#444444">Aturan Main</text>
+<text x="614.4" y="41.9" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#444444">Lapangan &amp; Fasilitas</text>
+<text x="528.6" y="41.9" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#444444">Beranda</text>
+</g>
+<g id="Hero">
+<rect x="0" y="76" width="1440" height="833.4" fill="#D6D6D6" id="Hero-BG"/>
+<g id="Promo-Alert">
+<rect x="150.0" y="100.0" width="1140.0" height="54.0" rx="14.0" fill="#1A1A1A" fill-opacity="0.0" stroke="#555555" stroke-width="1"/>
+<rect x="150.0" y="100.0" width="1140.0" height="54.0" rx="14.0" fill="#EDEDED" stroke="#9A9A9A" stroke-width="1"/>
+<text x="174.0" y="130.9" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#1A1A1A"><tspan font-weight="600" fill="#555555">Promo Member Baru.</tspan> Dapatkan diskon 20% untuk booking pertama di jam pagi (07.00 - 11.00 WIB).</text>
+<text x="1262.0" y="134.0" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="300" fill="#1A1A1A" text-anchor="middle">×</text>
+</g>
+<line x1="150.0" y1="206.0" x2="178.0" y2="206.0" stroke="#555555" stroke-width="1" stroke-linecap="butt"/>
+<text x="190.0" y="209.5" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#555555">Pusat padel terbaik di kota</text>
+<text x="150.0" y="307.0" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="400" fill="#1A1A1A" letter-spacing="-1">Main padel lebih</text>
+<text x="150.0" y="383.4" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="400" fill="#1A1A1A" letter-spacing="-1">mudah &amp; seru</text>
+<text x="150.0" y="459.7" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="400" fill="#1A1A1A" letter-spacing="-1">bersama</text>
+<text x="150.0" y="536.0" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="400" fill="#1A1A1A" letter-spacing="-1">PadelMate</text>
+<text x="150.0" y="590.7" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#444444">Booking lapangan standar internasional, sewa peralatan lengkap,</text>
+<text x="150.0" y="618.8" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#444444">dan nikmati fasilitas olahraga modern dalam satu platform.</text>
+<rect x="150.0" y="659.4" width="185.9" height="48.0" rx="24.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="243.0" y="687.0" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1A1A1A" text-anchor="middle">Booking Lapangan</text>
+<rect x="347.9" y="659.4" width="177.8" height="48.0" rx="24.0" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+<text x="436.8" y="687.0" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1A1A1A" text-anchor="middle">Lihat Fasilitas</text>
+<line x1="150.0" y1="751.4" x2="795.0" y2="751.4" stroke="#9A9A9A" stroke-width="1" stroke-linecap="butt"/>
+<circle cx="153.0" cy="783.4" r="3" fill="#888888"/>
+<text x="168.0" y="786.5" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#444444">Buka setiap hari 07.00 - 23.00 WIB</text>
+<circle cx="442.3" cy="783.4" r="3" fill="#888888"/>
+<text x="457.3" y="786.5" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#444444">Kaca tempered 12mm</text>
+<circle cx="617.1" cy="783.4" r="3" fill="#888888"/>
+<text x="632.1" y="786.5" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#444444">Lampu LED 500 Lux</text>
+<g id="Hero-Visual">
+<path d="M891.0 710.065 V432.815 A199.5 199.5 0 0 1 1290.0 432.815 V710.065 Q1290.0 732.065 1268.0 732.065 H913.0 Q891.0 732.065 891.0 710.065 Z" fill="#E4E4E4" stroke="#B5B5B5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="891.0" y1="710.1" x2="1290.0" y2="273.3" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<line x1="1290.0" y1="710.1" x2="891.0" y2="273.3" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<rect x="1035.5" y="471.7" width="110.0" height="22.0" rx="11.0" fill="#FFFFFF"/>
+<text x="1090.5" y="485.5" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#7A7A7A" text-anchor="middle">Logo PadelMate</text>
+<rect x="839.0" y="603.4" width="168.9" height="209.1" rx="24.0" fill="#D6D6D6"/>
+<rect x="843.0" y="607.4" width="160.9" height="201.1" rx="20.0" fill="#E4E4E4"/>
+<line x1="843.0" y1="607.4" x2="1003.9" y2="808.5" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<line x1="1003.9" y1="607.4" x2="843.0" y2="808.5" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<rect x="902.7" y="696.9" width="41.4" height="22.0" rx="11.0" fill="#FFFFFF"/>
+<text x="923.5" y="710.8" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#7A7A7A" text-anchor="middle">Foto</text>
+<rect x="1102.0" y="706.1" width="196.0" height="62.0" rx="16.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="1118.0" y="729.8" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#1A1A1A" letter-spacing="0.5">PADELMATE</text>
+<text x="1118.0" y="748.5" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#1A1A1A">Club • Courts • Community</text>
+</g>
+</g>
+<g id="Lapangan-Fasilitas">
+<rect x="0" y="909.38" width="1440" height="1484.6" fill="#FFFFFF" id="Lapangan-BG"/>
+<text x="150.0" y="1051.3" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="400" fill="#1A1A1A" letter-spacing="-0.5">Pilihan Lapangan &amp;</text>
+<text x="150.0" y="1111.8" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="400" fill="#1A1A1A" letter-spacing="-0.5">Fasilitas</text>
+<text x="890.0" y="1087.1" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#7A7A7A">Pilih arena terbaik sesuai kebutuhan</text>
+<text x="890.0" y="1112.7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#7A7A7A">pertandinganmu</text>
+<g id="Card-Indoor-Arena">
+<rect x="150.0" y="1190.3" width="348.0" height="232.0" rx="22.0" fill="#E4E4E4"/>
+<line x1="150.0" y1="1190.3" x2="498.0" y2="1422.3" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<line x1="498.0" y1="1190.3" x2="150.0" y2="1422.3" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<rect x="274.7" y="1295.3" width="98.7" height="22.0" rx="11.0" fill="#FFFFFF"/>
+<text x="324.0" y="1309.2" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#7A7A7A" text-anchor="middle">Foto Indoor A</text>
+<rect x="154.0" y="1444.3" width="105.0" height="26.0" rx="13.0" fill="#E6E6E6"/>
+<text x="168.0" y="1459.6" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#333333">Indoor • AC</text>
+<text x="154.0" y="1504.8" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" fill="#1A1A1A" letter-spacing="-0.2">Indoor Arena A</text>
+<text x="154.0" y="1534.8" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" fill="#1A1A1A" letter-spacing="-0.2">(Panoramic)</text>
+<text x="154.0" y="1566.9" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#7A7A7A">Lapangan kaca panoramik standar WPT dengan</text>
+<text x="154.0" y="1590.9" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#7A7A7A">pencahayaan anti-silau dan pendingin</text>
+<text x="154.0" y="1614.8" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#7A7A7A">ruangan.</text>
+<line x1="154.0" y1="1642.1" x2="494.0" y2="1642.1" stroke="#BDBDBD" stroke-width="1" stroke-linecap="butt"/>
+<text x="154.0" y="1670.4" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1A1A1A">Rp 350.000 / jam</text>
+<text x="476.0" y="1669.6" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="end">Detail</text>
+<path d="M485.5 1664.865 L490.0 1669.365 L494.5 1664.865" fill="none" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="Card-Indoor-Arena">
+<rect x="546.0" y="1190.3" width="348.0" height="232.0" rx="22.0" fill="#E4E4E4"/>
+<line x1="546.0" y1="1190.3" x2="894.0" y2="1422.3" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<line x1="894.0" y1="1190.3" x2="546.0" y2="1422.3" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<rect x="670.7" y="1295.3" width="98.7" height="22.0" rx="11.0" fill="#FFFFFF"/>
+<text x="720.0" y="1309.2" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#7A7A7A" text-anchor="middle">Foto Indoor B</text>
+<rect x="550.0" y="1444.3" width="70.0" height="26.0" rx="13.0" fill="#E6E6E6"/>
+<text x="564.0" y="1459.6" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#333333">Indoor</text>
+<text x="550.0" y="1504.8" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" fill="#1A1A1A" letter-spacing="-0.2">Indoor Arena B (Club</text>
+<text x="550.0" y="1534.8" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" fill="#1A1A1A" letter-spacing="-0.2">Court)</text>
+<text x="550.0" y="1566.9" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#7A7A7A">Rumput sintetis monofilamen kualitas</text>
+<text x="550.0" y="1590.9" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#7A7A7A">premium, cocok untuk latihan rutin maupun</text>
+<text x="550.0" y="1614.8" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#7A7A7A">sparing santai.</text>
+<line x1="550.0" y1="1642.1" x2="890.0" y2="1642.1" stroke="#BDBDBD" stroke-width="1" stroke-linecap="butt"/>
+<text x="550.0" y="1670.4" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1A1A1A">Rp 300.000 / jam</text>
+<text x="872.0" y="1669.6" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="end">Detail</text>
+<path d="M881.5 1664.865 L886.0 1669.365 L890.5 1664.865" fill="none" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="Card-Outdoor-Sky">
+<rect x="942.0" y="1190.3" width="348.0" height="232.0" rx="22.0" fill="#E4E4E4"/>
+<line x1="942.0" y1="1190.3" x2="1290.0" y2="1422.3" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<line x1="1290.0" y1="1190.3" x2="942.0" y2="1422.3" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<rect x="1069.8" y="1295.3" width="92.3" height="22.0" rx="11.0" fill="#FFFFFF"/>
+<text x="1116.0" y="1309.2" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#7A7A7A" text-anchor="middle">Foto Outdoor</text>
+<rect x="946.0" y="1444.3" width="77.0" height="26.0" rx="13.0" fill="#E6E6E6"/>
+<text x="960.0" y="1459.6" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#333333">Outdoor</text>
+<text x="946.0" y="1504.8" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" fill="#1A1A1A" letter-spacing="-0.2">Outdoor Sky Court</text>
+<text x="946.0" y="1536.9" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#7A7A7A">Nikmati sensasi bermain di ruang terbuka</text>
+<text x="946.0" y="1560.9" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#7A7A7A">dengan sirkulasi udara segar dan pemandangan</text>
+<text x="946.0" y="1584.8" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#7A7A7A">kota.</text>
+<line x1="946.0" y1="1612.1" x2="1286.0" y2="1612.1" stroke="#BDBDBD" stroke-width="1" stroke-linecap="butt"/>
+<text x="946.0" y="1640.4" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1A1A1A">Rp 250.000 / jam</text>
+<text x="1268.0" y="1639.6" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="end">Detail</text>
+<path d="M1277.5 1634.865 L1282.0 1639.365 L1286.5 1634.865" fill="none" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="Card-Pro-Shop">
+<rect x="150.0" y="1733.1" width="546.0" height="364.0" rx="22.0" fill="#E4E4E4"/>
+<line x1="150.0" y1="1733.1" x2="696.0" y2="2097.1" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<line x1="696.0" y1="1733.1" x2="150.0" y2="2097.1" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<rect x="373.7" y="1904.1" width="98.7" height="22.0" rx="11.0" fill="#FFFFFF"/>
+<text x="423.0" y="1918.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#7A7A7A" text-anchor="middle">Foto Pro Shop</text>
+<rect x="154.0" y="2119.1" width="91.0" height="26.0" rx="13.0" fill="#E6E6E6"/>
+<text x="168.0" y="2134.4" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#333333">Equipment</text>
+<text x="154.0" y="2179.6" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" fill="#1A1A1A" letter-spacing="-0.2">Pro Shop &amp; Rental Raket</text>
+<text x="154.0" y="2211.7" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#7A7A7A">Penyewaan raket padel carbon, pembelian bola baru, grip, dan aksesoris</text>
+<text x="154.0" y="2235.6" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#7A7A7A">olahraga lengkap.</text>
+<line x1="154.0" y1="2263.0" x2="692.0" y2="2263.0" stroke="#BDBDBD" stroke-width="1" stroke-linecap="butt"/>
+<text x="154.0" y="2291.3" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1A1A1A">Mulai Rp 50.000</text>
+<text x="674.0" y="2290.4" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="end">Detail</text>
+<path d="M683.5 2285.7149999999997 L688.0 2290.2149999999997 L692.5 2285.7149999999997" fill="none" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="Card-VIP-Lounge,">
+<rect x="744.0" y="1733.1" width="546.0" height="364.0" rx="22.0" fill="#E4E4E4"/>
+<line x1="744.0" y1="1733.1" x2="1290.0" y2="2097.1" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<line x1="1290.0" y1="1733.1" x2="744.0" y2="2097.1" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<rect x="964.5" y="1904.1" width="105.0" height="22.0" rx="11.0" fill="#FFFFFF"/>
+<text x="1017.0" y="1918.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#7A7A7A" text-anchor="middle">Foto Fasilitas</text>
+<rect x="748.0" y="2119.1" width="126.0" height="26.0" rx="13.0" fill="#E6E6E6"/>
+<text x="762.0" y="2134.4" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#333333">Fasilitas Umum</text>
+<text x="748.0" y="2179.6" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" fill="#1A1A1A" letter-spacing="-0.2">VIP Lounge, Cafe &amp; Shower Room</text>
+<text x="748.0" y="2211.7" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#7A7A7A">Ruang ganti bersih dengan air hangat, loker pribadi, serta kafe sehat</text>
+<text x="748.0" y="2235.6" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#7A7A7A">untuk bersantai usai bermain.</text>
+<line x1="748.0" y1="2263.0" x2="1286.0" y2="2263.0" stroke="#BDBDBD" stroke-width="1" stroke-linecap="butt"/>
+<text x="748.0" y="2291.3" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1A1A1A">Gratis untuk Pemain</text>
+<text x="1268.0" y="2290.4" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="end">Detail</text>
+<path d="M1277.5 2285.7149999999997 L1282.0 2290.2149999999997 L1286.5 2285.7149999999997" fill="none" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g id="Cara-Reservasi-Ketentuan">
+<rect x="0" y="2393.9649999999997" width="1440" height="508.0" fill="#F0F0F0" id="Tata-Tertib-BG"/>
+<text x="150.0" y="2505.8" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="400" fill="#1A1A1A" letter-spacing="-0.3">Cara Reservasi Lapangan</text>
+<circle cx="167.0" cy="2562.0" r="17" fill="#2B2B2B"/>
+<text x="167.0" y="2565.3" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="200.0" y="2568.8" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333">Pilih jenis lapangan dan tanggal bermain pada formulir.</text>
+<circle cx="167.0" cy="2616.0" r="17" fill="#2B2B2B"/>
+<text x="167.0" y="2619.3" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="200.0" y="2622.8" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333">Isi data diri dan jumlah pemain dengan lengkap.</text>
+<circle cx="167.0" cy="2670.0" r="17" fill="#2B2B2B"/>
+<text x="167.0" y="2673.3" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="200.0" y="2676.8" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333">Klik tombol konfirmasi dan simpan kode booking Anda.</text>
+<circle cx="167.0" cy="2724.0" r="17" fill="#2B2B2B"/>
+<text x="167.0" y="2727.3" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="200.0" y="2730.8" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333">Datang 15 menit sebelum jadwal untuk registrasi ulang.</text>
+<rect x="150.0" y="2770.0" width="177.8" height="48.0" rx="24.0" fill="#2B2B2B"/>
+<text x="238.9" y="2797.6" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Mulai reservasi</text>
+<text x="752.0" y="2505.8" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="400" fill="#1A1A1A" letter-spacing="-0.3">Ketentuan Bermain</text>
+<rect x="752.0" y="2547.9649999999997" width="538.0" height="206.0" fill="#FFFFFF" rx="22" stroke="#BDBDBD" stroke-opacity="1"/>
+<circle cx="792.0" cy="2583.0" r="11" fill="#E6E6E6"/>
+<path d="M787.0 2582.9649999999997 L791.0 2586.9649999999997 L798.0 2578.9649999999997" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="816.0" y="2590.8" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333">Wajib menggunakan sepatu olahraga non-marking.</text>
+<circle cx="792.0" cy="2629.0" r="11" fill="#E6E6E6"/>
+<path d="M787.0 2628.9649999999997 L791.0 2632.9649999999997 L798.0 2624.9649999999997" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="816.0" y="2636.8" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333">Dilarang membawa makanan dan minuman ke dalam area</text>
+<text x="816.0" y="2660.8" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333">rumput lapangan.</text>
+<circle cx="792.0" cy="2699.0" r="11" fill="#E6E6E6"/>
+<path d="M787.0 2698.9649999999997 L791.0 2702.9649999999997 L798.0 2694.9649999999997" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="816.0" y="2706.8" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333">Pembatalan jadwal maksimal dilakukan H-1 sebelum waktu</text>
+<text x="816.0" y="2730.8" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333">main.</text>
+</g>
+<g id="FAQ">
+<rect x="0" y="2901.9649999999997" width="1440" height="629.9" fill="#FFFFFF" id="FAQ-BG"/>
+<text x="150.0" y="3039.0" font-family="Inter, Arial, sans-serif" font-size="50" font-weight="400" fill="#1A1A1A" letter-spacing="-0.5">Pertanyaan</text>
+<text x="150.0" y="3093.0" font-family="Inter, Arial, sans-serif" font-size="50" font-weight="400" fill="#1A1A1A" letter-spacing="-0.5">yang sering</text>
+<text x="150.0" y="3147.0" font-family="Inter, Arial, sans-serif" font-size="50" font-weight="400" fill="#1A1A1A" letter-spacing="-0.5">diajukan</text>
+<line x1="610.0" y1="2998.0" x2="1290.0" y2="2998.0" stroke="#BDBDBD" stroke-width="1" stroke-linecap="butt"/>
+<text x="610.0" y="3033.1" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#1A1A1A">Bagaimana cara membatalkan atau mengubah jadwal?</text>
+<path d="M1274 3033.5649999999996 L1280 3027.5649999999996 L1286 3033.5649999999996" fill="none" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="610.0" y="3068.3" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#7A7A7A">Pembatalan jadwal maksimal dilakukan H-1 sebelum waktu main.</text>
+<line x1="610.0" y1="3099.9" x2="1290.0" y2="3099.9" stroke="#BDBDBD" stroke-width="1" stroke-linecap="butt"/>
+<text x="610.0" y="3135.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#1A1A1A">Apakah saya bisa menyewa raket dan bola?</text>
+<line x1="1274.0" y1="3131.5" x2="1286.0" y2="3131.5" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="1280.0" y1="3125.5" x2="1280.0" y2="3137.5" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="610.0" y1="3167.1" x2="1290.0" y2="3167.1" stroke="#BDBDBD" stroke-width="1" stroke-linecap="butt"/>
+<text x="610.0" y="3202.2" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#1A1A1A">Sepatu apa yang boleh dipakai?</text>
+<line x1="1274.0" y1="3198.7" x2="1286.0" y2="3198.7" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="1280.0" y1="3192.7" x2="1280.0" y2="3204.7" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="610.0" y1="3234.3" x2="1290.0" y2="3234.3" stroke="#BDBDBD" stroke-width="1" stroke-linecap="butt"/>
+<text x="610.0" y="3269.4" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#1A1A1A">Jam berapa lapangan buka?</text>
+<line x1="1274.0" y1="3265.9" x2="1286.0" y2="3265.9" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="1280.0" y1="3259.9" x2="1280.0" y2="3271.9" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="610.0" y1="3301.5" x2="1290.0" y2="3301.5" stroke="#BDBDBD" stroke-width="1" stroke-linecap="butt"/>
+<text x="610.0" y="3336.6" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#1A1A1A">Fasilitas apa yang gratis untuk pemain?</text>
+<line x1="1274.0" y1="3333.1" x2="1286.0" y2="3333.1" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="1280.0" y1="3327.1" x2="1280.0" y2="3339.1" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="610.0" y1="3368.7" x2="1290.0" y2="3368.7" stroke="#BDBDBD" stroke-width="1" stroke-linecap="butt"/>
+<text x="610.0" y="3403.8" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#1A1A1A">Kapan saya harus datang?</text>
+<line x1="1274.0" y1="3400.3" x2="1286.0" y2="3400.3" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="1280.0" y1="3394.3" x2="1280.0" y2="3406.3" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="610.0" y1="3435.9" x2="1290.0" y2="3435.9" stroke="#BDBDBD" stroke-width="1" stroke-linecap="butt"/>
+</g>
+<g id="Lokasi">
+<rect x="0" y="3531.9149999999986" width="1440" height="556.0" fill="#F0F0F0" id="Lokasi-BG"/>
+<text x="150.0" y="3659.3" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="400" fill="#1A1A1A" letter-spacing="-0.5">Kunjungi kami</text>
+<text x="150.0" y="3706.6" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#7A7A7A">Alamat</text>
+<text x="150.0" y="3737.8" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#1A1A1A">Jl. Srengseng Sawah, Jagakarsa, Jakarta Selatan</text>
+<text x="150.0" y="3778.2" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#7A7A7A">Jam buka</text>
+<text x="150.0" y="3809.4" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#1A1A1A">Setiap hari 07.00 - 23.00 WIB</text>
+<rect x="150.0" y="3847.1" width="210.3" height="48.0" rx="24.0" fill="#2B2B2B"/>
+<text x="255.1" y="3874.8" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Buka di Google Maps</text>
+<rect x="650.0" y="3619.9" width="640.0" height="380.0" rx="22.0" fill="#E4E4E4"/>
+<line x1="650.0" y1="3619.9" x2="1290.0" y2="3999.9" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<line x1="1290.0" y1="3619.9" x2="650.0" y2="3999.9" stroke="#B5B5B5" stroke-width="1" stroke-linecap="butt"/>
+<rect x="911.1" y="3798.9" width="117.8" height="22.0" rx="11.0" fill="#FFFFFF"/>
+<text x="970.0" y="3812.8" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#7A7A7A" text-anchor="middle">Peta Google Maps</text>
+</g>
+<g id="Footer">
+<rect x="0" y="4087.9149999999986" width="1440" height="411.0" fill="#D6D6D6" id="Footer-BG"/>
+<circle cx="159.0" cy="4183.9" r="9" fill="#888888" fill-opacity="0.18"/>
+<circle cx="159.0" cy="4183.9" r="5" fill="#888888"/>
+<text x="176.0" y="4192.5" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="400" fill="#1A1A1A" letter-spacing="3">PADEL<tspan fill="#555555">MATE</tspan></text>
+<text x="150.0" y="4230.5" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Main padel lebih mudah &amp; seru. Booking lapangan</text>
+<text x="150.0" y="4254.4" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">standar internasional dan nikmati fasilitas olahraga</text>
+<text x="150.0" y="4278.4" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">modern.</text>
+<text x="710.0" y="4182.7" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="400" fill="#555555">Jelajahi</text>
+<text x="710.0" y="4217.8" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Beranda</text>
+<text x="710.0" y="4246.8" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Lapangan &amp; Fasilitas</text>
+<text x="710.0" y="4275.8" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Aturan Main</text>
+<text x="710.0" y="4304.8" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">FAQ</text>
+<text x="710.0" y="4333.8" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Reservasi</text>
+<text x="990.0" y="4182.7" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="400" fill="#555555">Kunjungi kami</text>
+<text x="990.0" y="4222.5" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Jl. Srengseng Sawah, Jagakarsa, Jakarta</text>
+<text x="990.0" y="4246.4" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Selatan</text>
+<text x="990.0" y="4276.4" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Buka setiap hari 07.00 - 23.00 WIB</text>
+<line x1="150.0" y1="4398.9" x2="1290.0" y2="4398.9" stroke="#9A9A9A" stroke-width="1" stroke-linecap="butt"/>
+<text x="150.0" y="4436.9" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#777777">© 2026 PadelMate Indonesia - Tugas Besar Desain Web Kelompok AJA.</text>
+<text x="150.0" y="4460.9" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#777777">Foto: Pi.1415926535, Acabashi, dan Laurix67 (CC BY-SA 4.0); raket dan bola: Anton Gustafsson (CC BY 2.0). Semua digunakan tanpa perubahan.</text>
+</g>
+</svg>

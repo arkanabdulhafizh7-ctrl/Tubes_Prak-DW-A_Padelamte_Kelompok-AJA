@@ -39,104 +39,61 @@ Website **PadelMate** terdiri dari dua halaman utama yang saling terintegrasi da
 
 ## 2. Wireframe (Kerangka Tata Letak)
 
-Tahap *wireframe* (`docs/wireframe/`) menampilkan versi grayscale dari halaman dan state interaksi terkini untuk memetakan hierarki konten, termasuk slot waktu dan panel tarif statis. SVG merujuk ke tangkapan layar di `docs/wireframe/captures/`.
+Tahap *wireframe* (`docs/wireframe/`) menampilkan struktur informasi dan hierarki tata letak dalam format grayscale untuk desktop, tablet, dan mobile.
 
-### Wireframe Halaman Beranda (Desktop & Mobile)
-<table>
-  <thead>
-    <tr>
-      <th align="center">Tampilan Desktop</th>
-      <th align="center">Tampilan Mobile</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top" align="center">
-        <img src="docs/wireframe/wireframe-beranda-utama-desktop.svg" alt="Wireframe Beranda Desktop">
-      </td>
-      <td valign="top" align="center">
-        <img src="docs/wireframe/wireframe-beranda-utama-mobile.svg" alt="Wireframe Beranda Mobile">
-      </td>
-    </tr>
-  </tbody>
-</table>
+### Wireframe Halaman Beranda
 
-### Wireframe Halaman Reservasi, Modal & Konfirmasi
-<table>
-  <thead>
-    <tr>
-      <th align="center">Formulir Reservasi (Desktop)</th>
-      <th align="center">Modal Konfirmasi</th>
-      <th align="center">Bukti Reservasi</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top" align="center">
-        <img src="docs/wireframe/wireframe-reservasi-kosong-desktop.svg" alt="Wireframe Reservasi Desktop">
-      </td>
-      <td valign="top" align="center">
-        <img src="docs/wireframe/wireframe-reservasi-modal-desktop.svg" alt="Wireframe Modal Desktop">
-      </td>
-      <td valign="top" align="center">
-        <img src="docs/wireframe/wireframe-reservasi-konfirmasi-desktop.svg" alt="Wireframe Konfirmasi Desktop">
-      </td>
-    </tr>
-  </tbody>
-</table>
+| Desktop | Tablet | Mobile |
+| :---: | :---: | :---: |
+| <img src="docs/wireframe/01-beranda-desktop-wireframe.svg" alt="Wireframe beranda desktop" width="280"> | <img src="docs/wireframe/01-beranda-tablet-wireframe.svg" alt="Wireframe beranda tablet" width="280"> | <img src="docs/wireframe/01-beranda-mobile-wireframe.svg" alt="Wireframe beranda mobile" width="280"> |
+
+### Wireframe Halaman Reservasi
+
+| Desktop | Tablet | Mobile |
+| :---: | :---: | :---: |
+| <img src="docs/wireframe/02-reservasi-desktop-wireframe.svg" alt="Wireframe reservasi desktop" width="280"> | <img src="docs/wireframe/02-reservasi-tablet-wireframe.svg" alt="Wireframe reservasi tablet" width="280"> | <img src="docs/wireframe/02-reservasi-mobile-wireframe.svg" alt="Wireframe reservasi mobile" width="280"> |
+
+### Wireframe Konfirmasi Reservasi Berhasil
+
+| Desktop | Tablet | Mobile |
+| :---: | :---: | :---: |
+| <img src="docs/wireframe/03-konfirmasi-berhasil-desktop-wireframe.svg" alt="Wireframe konfirmasi desktop" width="280"> | <img src="docs/wireframe/03-konfirmasi-berhasil-tablet-wireframe.svg" alt="Wireframe konfirmasi tablet" width="280"> | <img src="docs/wireframe/03-konfirmasi-berhasil-mobile-wireframe.svg" alt="Wireframe konfirmasi mobile" width="280"> |
+
+### Wireframe Modal Konfirmasi
+
+| Desktop | Tablet | Mobile |
+| :---: | :---: | :---: |
+| <img src="docs/wireframe/04-modal-konfirmasi-desktop-wireframe.svg" alt="Wireframe modal konfirmasi desktop" width="280"> | <img src="docs/wireframe/04-modal-konfirmasi-tablet-wireframe.svg" alt="Wireframe modal konfirmasi tablet" width="280"> | <img src="docs/wireframe/04-modal-konfirmasi-mobile-wireframe.svg" alt="Wireframe modal konfirmasi mobile" width="280"> |
 
 ---
 
 ## 3. Mockup (Desain Visual Akhir)
 
-Tahap *mockup* (`docs/mockup/`) menerapkan identitas visual PadelMate, tipografi, fotografi arena, serta variasi tampilan *Light Mode* dan *Dark Mode*.
+Tahap *mockup* (`docs/mockup/`) menerapkan identitas visual PadelMate, warna, tipografi, dan komponen desain akhir pada desktop, tablet, dan mobile.
 
-### Mockup Halaman Beranda (Light Mode & Dark Mode)
-<table>
-  <thead>
-    <tr>
-      <th align="center">Beranda — Light Mode</th>
-      <th align="center">Beranda — Dark Mode</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top" align="center">
-        <img src="docs/mockup/mockup-beranda-light.png" alt="Mockup Beranda Light">
-      </td>
-      <td valign="top" align="center">
-        <img src="docs/mockup/mockup-beranda-dark.png" alt="Mockup Beranda Dark">
-      </td>
-    </tr>
-  </tbody>
-</table>
+### Mockup Halaman Beranda
+
+| Desktop | Tablet | Mobile |
+| :---: | :---: | :---: |
+| <img src="docs/mockup/01-beranda-desktop-mockup.svg" alt="Mockup beranda desktop" width="280"> | <img src="docs/mockup/01-beranda-tablet-mockup.svg" alt="Mockup beranda tablet" width="280"> | <img src="docs/mockup/01-beranda-mobile-mockup.svg" alt="Mockup beranda mobile" width="280"> |
 
 ### Mockup Halaman Reservasi
-<table>
-  <thead>
-    <tr>
-      <th align="center">Reservasi — Light Mode</th>
-      <th align="center">Reservasi — Dark Mode</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top" align="center">
-        <img src="docs/mockup/mockup-reservasi-light.png" alt="Mockup Reservasi Light">
-      </td>
-      <td valign="top" align="center">
-        <img src="docs/mockup/mockup-reservasi-dark.png" alt="Mockup Reservasi Dark">
-      </td>
-    </tr>
-  </tbody>
-</table>
 
-### Mockup Alur Reservasi
-Mockup alur memperlihatkan pilihan lapangan, formulir kosong dan terisi, modal konfirmasi, hingga bukti booking pada dua ukuran layar.
+| Desktop | Tablet | Mobile |
+| :---: | :---: | :---: |
+| <img src="docs/mockup/02-reservasi-desktop-mockup.svg" alt="Mockup reservasi desktop" width="280"> | <img src="docs/mockup/02-reservasi-tablet-mockup.svg" alt="Mockup reservasi tablet" width="280"> | <img src="docs/mockup/02-reservasi-mobile-mockup.svg" alt="Mockup reservasi mobile" width="280"> |
 
-| Desktop | Mobile |
-| :---: | :---: |
-| <img src="docs/mockup/mockup-alur-reservasi-desktop.png" alt="Alur reservasi desktop"> | <img src="docs/mockup/mockup-alur-reservasi-mobile.png" alt="Alur reservasi mobile"> |
+### Mockup Konfirmasi Reservasi Berhasil
+
+| Desktop | Tablet | Mobile |
+| :---: | :---: | :---: |
+| <img src="docs/mockup/03-konfirmasi-berhasil-desktop-mockup.svg" alt="Mockup konfirmasi desktop" width="280"> | <img src="docs/mockup/03-konfirmasi-berhasil-tablet-mockup.svg" alt="Mockup konfirmasi tablet" width="280"> | <img src="docs/mockup/03-konfirmasi-berhasil-mobile-mockup.svg" alt="Mockup konfirmasi mobile" width="280"> |
+
+### Mockup Modal Konfirmasi
+
+| Desktop | Tablet | Mobile |
+| :---: | :---: | :---: |
+| <img src="docs/mockup/04-modal-konfirmasi-desktop-mockup.svg" alt="Mockup modal konfirmasi desktop" width="280"> | <img src="docs/mockup/04-modal-konfirmasi-tablet-mockup.svg" alt="Mockup modal konfirmasi tablet" width="280"> | <img src="docs/mockup/04-modal-konfirmasi-mobile-mockup.svg" alt="Mockup modal konfirmasi mobile" width="280"> |
 
 ---
 
@@ -212,25 +169,41 @@ Berikut hasil akhir implementasi kode HTML5, CSS3, dan Bootstrap 5 yang telah di
   </tbody>
 </table>
 
+## link figma : https://www.figma.com/design/VbiTBNoEKm0rNURmXixL7L/padlemate?node-id=1-2&t=xIirtl6zl0duMRBe-1
+
 ---
 
 ## 5. Struktur Direktori Proyek
 
 ```text
-padelmate/
+Tubes_Prak-DW-A_Padelamte_Kelompok-AJA/
 ├── css/
 │   └── style.css                          # Stylesheet kustom & tema Light/Dark
 ├── docs/
-│   ├── arsip-lama/                        # Arsip rancangan SVG tahap awal
 │   ├── bukti-pengujian/
 │   │   ├── tangkapan-layar/               # Screenshot uji desktop, tablet, mobile
 │   │   ├── bukti-responsif-beranda.png    # Ringkasan bukti responsif beranda
 │   │   └── bukti-responsif-reservasi.png  # Ringkasan bukti responsif reservasi
-│   ├── mockup/                            # Mockup PNG dan tangkapan sumber
-│   │   └── captures/
-│   └── wireframe/                         # Wireframe SVG dan tangkapan sumber
-│       └── captures/
-├── img/                                   # Aset gambar arena, fasilitas, & logo
+│   ├── mockup/
+│   │   ├── 01-beranda-{desktop,tablet,mobile}-mockup.svg
+│   │   ├── 02-reservasi-{desktop,tablet,mobile}-mockup.svg
+│   │   ├── 03-konfirmasi-berhasil-{desktop,tablet,mobile}-mockup.svg
+│   │   └── 04-modal-konfirmasi-{desktop,tablet,mobile}-mockup.svg
+│   └── wireframe/
+│       ├── 01-beranda-{desktop,tablet,mobile}-wireframe.svg
+│       ├── 02-reservasi-{desktop,tablet,mobile}-wireframe.svg
+│       ├── 03-konfirmasi-berhasil-{desktop,tablet,mobile}-wireframe.svg
+│       └── 04-modal-konfirmasi-{desktop,tablet,mobile}-wireframe.svg
+├── img/
+│   ├── fasilitas-olahraga.jpg
+│   ├── lapangan-indoor-a.jpg
+│   ├── lapangan-indoor-b.jpg
+│   ├── lapangan-outdoor.jpg
+│   ├── padel-player-gemma.png
+│   ├── padelmate-hero-logo.svg
+│   └── pro-shop-olahraga.jpg
 ├── index.html                             # Halaman utama (Beranda)
 ├── reservasi.html                         # Halaman formulir reservasi lapangan
-└── README.md                              # Laporan dokumentasi proyek praktikum
+├── README.md                              # Laporan dokumentasi proyek praktikum
+└── .git/                                  # Metadata repository Git
+```
