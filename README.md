@@ -27,9 +27,9 @@ Website **PadelMate** terdiri dari dua halaman utama yang saling terintegrasi da
 * **FAQ & Lokasi Arena:** Menyediakan daftar pertanyaan yang sering diajukan (*accordion* interaktif) serta informasi alamat, jam operasional (07.00 – 23.00 WIB), dan peta lokasi di Jl. Srengseng Sawah, Jagakarsa, Jakarta Selatan.
 
 ### B. Halaman Reservasi (`reservasi.html`)
-* **Formulir Pemesanan & Validasi HTML5:** Memuat pilihan lapangan (`<select>`), tanggal bermain (`<input type="date">`), pilihan durasi dan slot jam mulai (`<input type="radio">`), nama lengkap dengan validasi pola huruf (`pattern="\D+"`), alamat email (`<input type="email">`), serta catatan tambahan (`<textarea>`), seluruhnya dilengkapi atribut `required`.
-* **Informasi Tarif & Ketentuan:** Panel samping berisi rincian tarif per jam setiap lapangan, biaya sewa raket, dan informasi promo diskon jam pagi (07.00 – 11.00 WIB).
-* **Alur Konfirmasi & Modal:** Saat formulir dikirim, muncul tampilan `modal` konfirmasi sebelum menampilkan halaman bukti reservasi beserta kode pemesanan (`PM-7K2QXD`).
+* **Formulir Pemesanan & Validasi HTML5:** Memuat pilihan lapangan (`<select>`), tanggal bermain (`<input type="date">`), pilihan durasi dan slot jam mulai (`<input type="radio">`), nama lengkap dengan validasi pola (`pattern="\D+"`), alamat email (`<input type="email">`), serta catatan tambahan (`<textarea>`), seluruhnya dilengkapi atribut `required`. Slot tersedia, terisi, dan dipilih ditampilkan langsung di formulir.
+* **Informasi Tarif & Ketentuan:** Panel statis “Informasi Tarif” menampilkan tarif per lapangan, biaya sewa raket, serta promo diskon jam pagi (07.00–11.00 WIB); tidak ada panel ringkasan harga yang berubah saat formulir diisi.
+* **Alur Konfirmasi & Modal:** Pengiriman formulir membuka modal konfirmasi berbasis target CSS, lalu tautannya menampilkan bukti reservasi dengan kode simulasi tetap (`PM-7K2QXD`). Data booking tidak disimpan ke server.
 
 ### C. Identitas Visual & Teknologi
 * **Struktur & Layout:** HTML5 Semantik (`<header>`, `<nav>`, `<main>`, `<section>`, `<aside>`, `<footer>`) dan sistem grid Bootstrap 5 (`container`, `row`, `col-*`).
@@ -39,7 +39,7 @@ Website **PadelMate** terdiri dari dua halaman utama yang saling terintegrasi da
 
 ## 2. Wireframe (Kerangka Tata Letak)
 
-Tahap *wireframe* (`docs/wireframe/`) merancang struktur tata letak (*low-fidelity*) untuk memetakan hierarki konten dan komponen antarmuka sebelum penerapan warna dan gambar.
+Tahap *wireframe* (`docs/wireframe/`) menampilkan versi grayscale dari halaman dan state interaksi terkini untuk memetakan hierarki konten, termasuk slot waktu dan panel tarif statis. SVG merujuk ke tangkapan layar di `docs/wireframe/captures/`.
 
 ### Wireframe Halaman Beranda (Desktop & Mobile)
 <table>
@@ -111,13 +111,12 @@ Tahap *mockup* (`docs/mockup/`) menerapkan identitas visual PadelMate, tipografi
   </tbody>
 </table>
 
-### Mockup Halaman & Alur Reservasi
+### Mockup Halaman Reservasi
 <table>
   <thead>
     <tr>
       <th align="center">Reservasi — Light Mode</th>
       <th align="center">Reservasi — Dark Mode</th>
-      <th align="center">Alur Reservasi — Mobile</th>
     </tr>
   </thead>
   <tbody>
@@ -128,12 +127,16 @@ Tahap *mockup* (`docs/mockup/`) menerapkan identitas visual PadelMate, tipografi
       <td valign="top" align="center">
         <img src="docs/mockup/mockup-reservasi-dark.png" alt="Mockup Reservasi Dark">
       </td>
-      <td valign="top" align="center">
-        <img src="docs/mockup/mockup-alur-reservasi-mobile.png" alt="Mockup Alur Reservasi Mobile">
-      </td>
     </tr>
   </tbody>
 </table>
+
+### Mockup Alur Reservasi
+Mockup alur memperlihatkan pilihan lapangan, formulir kosong dan terisi, modal konfirmasi, hingga bukti booking pada dua ukuran layar.
+
+| Desktop | Mobile |
+| :---: | :---: |
+| <img src="docs/mockup/mockup-alur-reservasi-desktop.png" alt="Alur reservasi desktop"> | <img src="docs/mockup/mockup-alur-reservasi-mobile.png" alt="Alur reservasi mobile"> |
 
 ---
 
@@ -223,9 +226,10 @@ padelmate/
 │   │   ├── tangkapan-layar/               # Screenshot uji desktop, tablet, mobile
 │   │   ├── bukti-responsif-beranda.png    # Ringkasan bukti responsif beranda
 │   │   └── bukti-responsif-reservasi.png  # Ringkasan bukti responsif reservasi
-│   ├── mockup/                            # Desain high-fidelity (PNG)
-│   ├── wireframe/                         # Kerangka tata letak low-fidelity (SVG)
-│   └── index.html                         # Halaman galeri dokumentasi UI
+│   ├── mockup/                            # Mockup PNG dan tangkapan sumber
+│   │   └── captures/
+│   └── wireframe/                         # Wireframe SVG dan tangkapan sumber
+│       └── captures/
 ├── img/                                   # Aset gambar arena, fasilitas, & logo
 ├── index.html                             # Halaman utama (Beranda)
 ├── reservasi.html                         # Halaman formulir reservasi lapangan
