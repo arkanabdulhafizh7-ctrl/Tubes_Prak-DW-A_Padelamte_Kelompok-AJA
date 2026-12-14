@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1551" viewBox="0 0 1440 1551">
+<defs></defs>
+<rect width="1440" height="1551" fill="#F7F3EA" id="Page-BG"/>
+<g id="Navbar">
+<rect x="0.0" y="0.0" width="1440.0" height="76.0" fill="#16302A" id="Navbar-BG"/>
+<circle cx="159.0" cy="38.0" r="9" fill="#C9E26E" fill-opacity="0.18"/>
+<circle cx="159.0" cy="38.0" r="5" fill="#C9E26E"/>
+<text x="176.0" y="45.0" font-family="Fraunces, Georgia, serif" font-size="25" font-weight="400" fill="#F7F3EA" letter-spacing="3">PADEL<tspan fill="#CDB88A">MATE</tspan></text>
+<rect x="1095.8" y="17.0" width="194.2" height="42.0" rx="21.0" fill="#CDB88A"/>
+<text x="1192.9" y="41.6" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="600" fill="#16302A" text-anchor="middle">Reservasi Sekarang</text>
+<circle cx="1060.8" cy="38.0" r="19" fill="none" stroke="#F7F3EA" stroke-width="1" stroke-opacity="0.14"/>
+<circle cx="1060.8" cy="38.0" r="5" fill="none" stroke="#F7F3EA" stroke-width="1.5"/>
+<line x1="1068.8" y1="38.0" x2="1071.3" y2="38.0" stroke="#F7F3EA" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="1066.5" y1="43.7" x2="1068.3" y2="45.4" stroke="#F7F3EA" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="1060.8" y1="46.0" x2="1060.8" y2="48.5" stroke="#F7F3EA" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="1055.2" y1="43.7" x2="1053.4" y2="45.4" stroke="#F7F3EA" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="1052.8" y1="38.0" x2="1050.3" y2="38.0" stroke="#F7F3EA" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="1055.2" y1="32.3" x2="1053.4" y2="30.6" stroke="#F7F3EA" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="1060.8" y1="30.0" x2="1060.8" y2="27.5" stroke="#F7F3EA" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="1066.5" y1="32.3" x2="1068.3" y2="30.6" stroke="#F7F3EA" stroke-width="1.4" stroke-linecap="round"/>
+<text x="971.7" y="41.9" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="500" fill="#BFC2BA">Lokasi</text>
+<text x="916.7" y="41.9" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="500" fill="#BFC2BA">FAQ</text>
+<text x="800.1" y="41.9" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="500" fill="#BFC2BA">Aturan Main</text>
+<text x="614.4" y="41.9" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="500" fill="#BFC2BA">Lapangan &amp; Fasilitas</text>
+<text x="528.6" y="41.9" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="500" fill="#BFC2BA">Beranda</text>
+</g>
+<g id="Page-Hero">
+<rect x="0" y="76" width="1440" height="298.0" fill="#16302A" id="Page-Hero-BG"/>
+<text x="150.0" y="123.9" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="500" fill="#CDB88A">← Kembali ke beranda</text>
+<text x="150.0" y="206.5" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="400" fill="#F7F3EA" letter-spacing="-0.5">Reservasi Lapangan</text>
+<text x="150.0" y="250.3" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="400" fill="#BFC2BA">Pilih lapangan, tanggal, durasi, dan jam bermain yang masih tersedia.</text>
+<circle cx="166.0" cy="302.0" r="16" fill="#C9E26E"/>
+<path d="M159 302.5 L164 307.0 L173 297.5" fill="none" stroke="#16302A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194.0" y="304.9" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="500" fill="#F7F3EA">Pilih jadwal</text>
+<circle cx="338.2" cy="302.0" r="16" fill="#C9E26E"/>
+<path d="M331.22 302.5 L336.22 307.0 L345.22 297.5" fill="none" stroke="#16302A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="366.2" y="304.9" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="500" fill="#F7F3EA">Isi data</text>
+<circle cx="479.7" cy="302.0" r="15.5" fill="none" stroke="#CDB88A" stroke-width="1.2"/>
+<text x="479.7" y="305.3" font-family="Fraunces, Georgia, serif" font-size="15" font-weight="500" fill="#CDB88A" text-anchor="middle">3</text>
+<text x="507.7" y="304.9" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="500" fill="#F7F3EA">Konfirmasi</text>
+</g>
+<g id="Kartu-Konfirmasi">
+<rect x="360.0" y="438.0" width="720" height="613.8" fill="#FCFAF5" rx="28" stroke="#16302A" stroke-opacity="0.12"/>
+<circle cx="720.0" cy="526.0" r="35" fill="none" stroke="#16302A" stroke-width="2.5"/>
+<path d="M705.0 527.0 L715.0 537.0 L736.0 515.0" fill="none" stroke="#16302A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="720.0" y="615.9" font-family="Fraunces, Georgia, serif" font-size="34" font-weight="400" fill="#16302A" text-anchor="middle" letter-spacing="-0.3">Reservasi berhasil dicatat</text>
+<text x="720.0" y="651.9" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="400" fill="#66726C" text-anchor="middle">Simpan dan tunjukkan kode booking ini saat registrasi ulang di lokasi.</text>
+<rect x="590.0" y="683.1" width="260.0" height="72.0" rx="16.0" fill="#E5EAE0" stroke="#16302A" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="6 5"/>
+<text x="720.0" y="727.3" font-family="Fraunces, Georgia, serif" font-size="32" font-weight="500" fill="#16302A" text-anchor="middle" letter-spacing="3">PM-7K2QXD</text>
+<text x="408.0" y="795.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="400" fill="#66726C">Status Booking</text>
+<text x="1032.0" y="795.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="600" fill="#16302A" text-anchor="end">Terkonfirmasi</text>
+<line x1="408.0" y1="809.1" x2="1032.0" y2="809.1" stroke="#16302A" stroke-width="1" stroke-linecap="butt" stroke-opacity="0.12" stroke-dasharray="4 4"/>
+<text x="408.0" y="835.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="400" fill="#66726C">Lokasi Arena</text>
+<text x="1032.0" y="835.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="600" fill="#16302A" text-anchor="end">PadelMate Jagakarsa, Jakarta Selatan</text>
+<line x1="408.0" y1="849.1" x2="1032.0" y2="849.1" stroke="#16302A" stroke-width="1" stroke-linecap="butt" stroke-opacity="0.12" stroke-dasharray="4 4"/>
+<text x="408.0" y="875.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="400" fill="#66726C">Registrasi Ulang</text>
+<text x="1032.0" y="875.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="600" fill="#16302A" text-anchor="end">Maksimal 15 menit sebelum jadwal</text>
+<line x1="408.0" y1="889.1" x2="1032.0" y2="889.1" stroke="#16302A" stroke-width="1" stroke-linecap="butt" stroke-opacity="0.12" stroke-dasharray="4 4"/>
+<text x="720.0" y="922.5" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.5" font-weight="400" fill="#66726C" text-anchor="middle">Simulasi HTML &amp; CSS murni (tanpa JavaScript / server).</text>
+<rect x="505.8" y="955.9" width="210.3" height="48.0" rx="24.0" fill="none" stroke="#16302A" stroke-width="1" stroke-opacity="0.35"/>
+<text x="610.9" y="983.5" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="600" fill="#16302A" text-anchor="middle">Buat reservasi baru</text>
+<rect x="732.1" y="955.9" width="202.2" height="48.0" rx="24.0" fill="#16302A"/>
+<text x="833.1" y="983.5" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="600" fill="#F7F3EA" text-anchor="middle">Kembali ke beranda</text>
+</g>
+<g id="Footer">
+<rect x="0" y="1139.85" width="1440" height="411.0" fill="#16302A" id="Footer-BG"/>
+<circle cx="159.0" cy="1235.8" r="9" fill="#C9E26E" fill-opacity="0.18"/>
+<circle cx="159.0" cy="1235.8" r="5" fill="#C9E26E"/>
+<text x="176.0" y="1244.4" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="400" fill="#F7F3EA" letter-spacing="3">PADEL<tspan fill="#CDB88A">MATE</tspan></text>
+<text x="150.0" y="1282.5" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="400" fill="#BFC2BA">Main padel lebih mudah &amp; seru. Booking lapangan</text>
+<text x="150.0" y="1306.4" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="400" fill="#BFC2BA">standar internasional dan nikmati fasilitas olahraga</text>
+<text x="150.0" y="1330.3" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="400" fill="#BFC2BA">modern.</text>
+<text x="710.0" y="1234.6" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="400" fill="#CDB88A">Jelajahi</text>
+<text x="710.0" y="1269.7" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="400" fill="#BFC2BA">Beranda</text>
+<text x="710.0" y="1298.7" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="400" fill="#BFC2BA">Lapangan &amp; Fasilitas</text>
+<text x="710.0" y="1327.7" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="400" fill="#BFC2BA">Aturan Main</text>
+<text x="710.0" y="1356.7" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="400" fill="#BFC2BA">FAQ</text>
+<text x="710.0" y="1385.7" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="400" fill="#BFC2BA">Reservasi</text>
+<text x="990.0" y="1234.6" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="400" fill="#CDB88A">Kunjungi kami</text>
+<text x="990.0" y="1274.5" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="400" fill="#BFC2BA">Jl. Srengseng Sawah, Jagakarsa, Jakarta</text>
+<text x="990.0" y="1298.4" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="400" fill="#BFC2BA">Selatan</text>
+<text x="990.0" y="1328.3" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="400" fill="#BFC2BA">Buka setiap hari 07.00 - 23.00 WIB</text>
+<line x1="150.0" y1="1450.8" x2="1290.0" y2="1450.8" stroke="#F7F3EA" stroke-width="1" stroke-linecap="butt" stroke-opacity="0.14"/>
+<text x="150.0" y="1488.8" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.5" font-weight="400" fill="#929B94">© 2026 PadelMate Indonesia - Tugas Besar Desain Web Kelompok AJA.</text>
+<text x="150.0" y="1512.8" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.5" font-weight="400" fill="#929B94">Foto: Pi.1415926535, Acabashi, dan Laurix67 (CC BY-SA 4.0); raket dan bola: Anton Gustafsson (CC BY 2.0). Semua digunakan tanpa perubahan.</text>
+</g>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390" height="1996" viewBox="0 0 390 1996">
+<defs></defs>
+<rect width="390" height="1996" fill="#FFFFFF" id="Page-BG"/>
+<g id="Navbar">
+<rect x="0.0" y="0.0" width="390.0" height="64.0" fill="#D6D6D6" id="Navbar-BG"/>
+<circle cx="25.0" cy="32.0" r="9" fill="#888888" fill-opacity="0.18"/>
+<circle cx="25.0" cy="32.0" r="5" fill="#888888"/>
+<text x="42.0" y="38.0" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="400" fill="#1A1A1A" letter-spacing="3">PADEL<tspan fill="#555555">MATE</tspan></text>
+<rect x="326.0" y="13.0" width="48.0" height="38.0" rx="19.0" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+<line x1="341.0" y1="26.0" x2="359.0" y2="26.0" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="341.0" y1="32.0" x2="359.0" y2="32.0" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="341.0" y1="38.0" x2="359.0" y2="38.0" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round"/>
+</g>
+<g id="Page-Hero">
+<rect x="0" y="64" width="390" height="377.2" fill="#D6D6D6" id="Page-Hero-BG"/>
+<text x="16.0" y="103.9" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#555555">← Kembali ke beranda</text>
+<text x="16.0" y="166.8" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="400" fill="#1A1A1A" letter-spacing="-0.5">Reservasi</text>
+<text x="16.0" y="210.8" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="400" fill="#1A1A1A" letter-spacing="-0.5">Lapangan</text>
+<text x="16.0" y="247.9" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#444444">Pilih lapangan, tanggal, durasi, dan jam</text>
+<text x="16.0" y="273.5" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#444444">bermain yang masih tersedia.</text>
+<circle cx="32.0" cy="325.2" r="16" fill="#888888"/>
+<path d="M25 325.7 L30 330.2 L39 320.7" fill="none" stroke="#D6D6D6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60.0" y="328.1" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#1A1A1A">Pilih jadwal</text>
+<circle cx="204.2" cy="325.2" r="16" fill="#888888"/>
+<path d="M197.22 325.7 L202.22 330.2 L211.22 320.7" fill="none" stroke="#D6D6D6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="232.2" y="328.1" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#1A1A1A">Isi data</text>
+<circle cx="32.0" cy="369.2" r="15.5" fill="none" stroke="#555555" stroke-width="1.2"/>
+<text x="32.0" y="372.5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#555555" text-anchor="middle">3</text>
+<text x="60.0" y="372.1" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#1A1A1A">Konfirmasi</text>
+</g>
+<g id="Kartu-Konfirmasi">
+<rect x="16.0" y="481.2" width="358" height="742.5" fill="#FFFFFF" rx="28" stroke="#BDBDBD" stroke-opacity="1"/>
+<circle cx="195.0" cy="545.2" r="35" fill="none" stroke="#1A1A1A" stroke-width="2.5"/>
+<path d="M180.0 546.2 L190.0 556.2 L211.0 534.2" fill="none" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="195.0" y="628.5" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" fill="#1A1A1A" text-anchor="middle" letter-spacing="-0.3">Reservasi berhasil</text>
+<text x="195.0" y="658.4" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" fill="#1A1A1A" text-anchor="middle" letter-spacing="-0.3">dicatat</text>
+<text x="195.0" y="691.8" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#7A7A7A" text-anchor="middle">Simpan dan tunjukkan kode booking ini</text>
+<text x="195.0" y="715.8" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#7A7A7A" text-anchor="middle">saat registrasi ulang di lokasi.</text>
+<rect x="40.0" y="747.0" width="310.0" height="72.0" rx="16.0" fill="#F0F0F0" stroke="#1A1A1A" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="195.0" y="791.2" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="500" fill="#1A1A1A" text-anchor="middle" letter-spacing="3">PM-7K2QXD</text>
+<text x="40.0" y="857.7" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#7A7A7A">Status Booking</text>
+<text x="40.0" y="884.5" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1A1A1A">Terkonfirmasi</text>
+<line x1="40.0" y1="890.8" x2="350.0" y2="890.8" stroke="#BDBDBD" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4 4"/>
+<text x="40.0" y="915.4" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#7A7A7A">Lokasi Arena</text>
+<text x="40.0" y="942.3" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1A1A1A">PadelMate Jagakarsa, Jakarta Selatan</text>
+<line x1="40.0" y1="948.5" x2="350.0" y2="948.5" stroke="#BDBDBD" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4 4"/>
+<text x="40.0" y="973.2" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#7A7A7A">Registrasi Ulang</text>
+<text x="40.0" y="1000.0" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1A1A1A">Maksimal 15 menit sebelum jadwal</text>
+<line x1="40.0" y1="1006.2" x2="350.0" y2="1006.2" stroke="#BDBDBD" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4 4"/>
+<text x="195.0" y="1039.6" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#7A7A7A" text-anchor="middle">Simulasi HTML &amp; CSS murni (tanpa JavaScript /</text>
+<text x="195.0" y="1058.4" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#7A7A7A" text-anchor="middle">server).</text>
+<rect x="40.0" y="1091.8" width="310.0" height="48.0" rx="24.0" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+<text x="195.0" y="1119.4" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1A1A1A" text-anchor="middle">Buat reservasi baru</text>
+<rect x="40.0" y="1151.8" width="310.0" height="48.0" rx="24.0" fill="#2B2B2B"/>
+<text x="195.0" y="1179.4" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Kembali ke beranda</text>
+</g>
+<g id="Footer">
+<rect x="0" y="1271.75" width="390" height="724.5" fill="#D6D6D6" id="Footer-BG"/>
+<circle cx="25.0" cy="1343.8" r="9" fill="#888888" fill-opacity="0.18"/>
+<circle cx="25.0" cy="1343.8" r="5" fill="#888888"/>
+<text x="42.0" y="1352.3" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="400" fill="#1A1A1A" letter-spacing="3">PADEL<tspan fill="#555555">MATE</tspan></text>
+<text x="16.0" y="1390.4" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Main padel lebih mudah &amp; seru. Booking</text>
+<text x="16.0" y="1414.3" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">lapangan standar internasional dan nikmati</text>
+<text x="16.0" y="1438.2" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">fasilitas olahraga modern.</text>
+<text x="16.0" y="1496.3" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="400" fill="#555555">Jelajahi</text>
+<text x="16.0" y="1531.4" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Beranda</text>
+<text x="16.0" y="1560.4" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Lapangan &amp; Fasilitas</text>
+<text x="16.0" y="1589.4" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Aturan Main</text>
+<text x="16.0" y="1618.4" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">FAQ</text>
+<text x="16.0" y="1647.4" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Reservasi</text>
+<text x="16.0" y="1693.3" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="400" fill="#555555">Kunjungi kami</text>
+<text x="16.0" y="1733.1" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Jl. Srengseng Sawah, Jagakarsa, Jakarta</text>
+<text x="16.0" y="1757.1" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Selatan</text>
+<text x="16.0" y="1787.0" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#444444">Buka setiap hari 07.00 - 23.00 WIB</text>
+<line x1="16.0" y1="1836.3" x2="374.0" y2="1836.3" stroke="#9A9A9A" stroke-width="1" stroke-linecap="butt"/>
+<text x="16.0" y="1874.3" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#777777">© 2026 PadelMate Indonesia - Tugas Besar Desain Web</text>
+<text x="16.0" y="1894.3" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#777777">Kelompok AJA.</text>
+<text x="16.0" y="1918.3" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#777777">Foto: Pi.1415926535, Acabashi, dan Laurix67 (CC BY-SA</text>
+<text x="16.0" y="1938.3" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#777777">4.0); raket dan bola: Anton Gustafsson (CC BY 2.0).</text>
+<text x="16.0" y="1958.3" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#777777">Semua digunakan tanpa perubahan.</text>
+</g>
+</svg>

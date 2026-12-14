@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="900" viewBox="0 0 1440 900">
+<defs></defs>
+<g id="Latar-Halaman">
+<rect x="0.0" y="0.0" width="1440.0" height="900.0" fill="#F7F3EA"/>
+<rect x="0.0" y="0.0" width="1440.0" height="76.0" fill="#16302A"/>
+<circle cx="159.0" cy="38.0" r="9" fill="#C9E26E" fill-opacity="0.18"/>
+<circle cx="159.0" cy="38.0" r="5" fill="#C9E26E"/>
+<text x="176.0" y="45.0" font-family="Fraunces, Georgia, serif" font-size="25" font-weight="400" fill="#F7F3EA" letter-spacing="3">PADEL<tspan fill="#CDB88A">MATE</tspan></text>
+<rect x="0.0" y="76.0" width="1440.0" height="220.0" fill="#16302A"/>
+</g>
+<g id="Overlay">
+<rect x="0.0" y="0.0" width="1440.0" height="900.0" fill="#0E1B17" fill-opacity="0.62"/>
+<rect x="460.0" y="300.0" width="520.0" height="300.0" rx="24.0" fill="#FCFAF5" stroke="#16302A" stroke-width="1" stroke-opacity="0.12"/>
+<text x="500.0" y="363.0" font-family="Fraunces, Georgia, serif" font-size="28" font-weight="400" fill="#16302A" letter-spacing="-0.3">Konfirmasi Reservasi Anda?</text>
+<text x="500.0" y="409.2" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="400" fill="#66726C">Pastikan pilihan lapangan, tanggal, jam mulai, dan data</text>
+<text x="500.0" y="433.9" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="400" fill="#66726C">diri pada formulir sudah sesuai sebelum melanjutkan.</text>
+<rect x="770.3" y="512.0" width="169.7" height="48.0" rx="24.0" fill="#16302A"/>
+<text x="855.2" y="539.6" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="600" fill="#F7F3EA" text-anchor="middle">Ya, konfirmasi</text>
+<rect x="629.2" y="512.0" width="129.1" height="48.0" rx="24.0" fill="none" stroke="#16302A" stroke-width="1" stroke-opacity="0.35"/>
+<text x="693.8" y="539.6" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="600" fill="#16302A" text-anchor="middle">Ubah data</text>
+</g>
+</svg>

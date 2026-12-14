@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="768" height="1024" viewBox="0 0 768 1024">
+<defs></defs>
+<g id="Latar-Halaman">
+<rect x="0.0" y="0.0" width="768.0" height="1024.0" fill="#FFFFFF"/>
+<rect x="0.0" y="0.0" width="768.0" height="68.0" fill="#D6D6D6"/>
+<circle cx="33.0" cy="34.0" r="9" fill="#888888" fill-opacity="0.18"/>
+<circle cx="33.0" cy="34.0" r="5" fill="#888888"/>
+<text x="50.0" y="41.0" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" fill="#1A1A1A" letter-spacing="3">PADEL<tspan fill="#555555">MATE</tspan></text>
+<rect x="0.0" y="68.0" width="768.0" height="220.0" fill="#D6D6D6"/>
+</g>
+<g id="Overlay">
+<rect x="0.0" y="0.0" width="768.0" height="1024.0" fill="#000000" fill-opacity="0.45"/>
+<rect x="124.0" y="362.0" width="520.0" height="300.0" rx="24.0" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+<text x="164.0" y="425.0" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="400" fill="#1A1A1A" letter-spacing="-0.3">Konfirmasi Reservasi Anda?</text>
+<text x="164.0" y="471.2" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#7A7A7A">Pastikan pilihan lapangan, tanggal, jam mulai, dan data</text>
+<text x="164.0" y="495.9" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#7A7A7A">diri pada formulir sudah sesuai sebelum melanjutkan.</text>
+<rect x="434.3" y="574.0" width="169.7" height="48.0" rx="24.0" fill="#2B2B2B"/>
+<text x="519.2" y="601.6" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Ya, konfirmasi</text>
+<rect x="293.2" y="574.0" width="129.1" height="48.0" rx="24.0" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+<text x="357.8" y="601.6" font-family="Inter, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1A1A1A" text-anchor="middle">Ubah data</text>
+</g>
+</svg>

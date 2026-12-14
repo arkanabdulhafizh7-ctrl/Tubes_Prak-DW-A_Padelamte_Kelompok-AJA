@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PadelMate - Website Informasi dan Reservasi Lapangan Padel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+    <input type="checkbox" id="themeSwitch" class="state-toggle" aria-hidden="true">
+
+    <div class="page-shell">
+        <div class="scroll-progress" aria-hidden="true"></div>
+
+        <header class="sticky-top">
+            <nav class="navbar navbar-expand-lg navbar-dark custom-navbar" aria-label="Navigasi utama">
+                <div class="container">
+                    <a class="brand" href="#beranda" aria-label="PadelMate, ke beranda"><span class="brand-mark"></span>PADEL<em>MATE</em></a>
+
+                    <input type="checkbox" id="navToggle" class="state-toggle" aria-hidden="true">
+                    <label for="navToggle" class="navbar-toggler" aria-label="Buka atau tutup menu navigasi">
+                        <span class="navbar-toggler-icon"></span>
+                    </label>
+
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto align-items-lg-center">
+                            <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#lapangan">Lapangan &amp; Fasilitas</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#tata-tertib">Aturan Main</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#lokasi">Lokasi</a></li>
+                            <li class="nav-item ms-lg-2">
+                                <label for="themeSwitch" class="theme-toggle" title="Ganti mode terang / gelap" aria-label="Beralih mode terang atau gelap">
+                                    <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+                                    <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+                                </label>
+                            </li>
+                            <li class="nav-item ms-lg-3"><a class="btn btn-club nav-cta" href="reservasi.html">Reservasi Sekarang</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section id="beranda" class="hero-section">
+                <div class="container">
+                    <input type="checkbox" id="closePromo" class="state-toggle" aria-hidden="true">
+                    <div class="alert alert-custom alert-dismissible mb-5 hero-in" role="alert">
+                        <span><strong>Promo Member Baru.</strong> Dapatkan diskon 20% untuk booking pertama di jam pagi (07.00 - 11.00 WIB).</span>
+                        <label for="closePromo" class="btn-close btn-close-white" aria-label="Tutup promo"></label>
+                    </div>
+
+                    <div class="row align-items-center g-4 g-lg-5">
+                        <div class="col-lg-7">
+                            <span class="hero-badge hero-in" style="--i:1">Pusat padel terbaik di kota</span>
+                            <h1 class="display hero-title hero-in" style="--i:2">Main padel lebih mudah &amp; seru bersama PadelMate</h1>
+                            <p class="hero-lead hero-in" style="--i:3">Booking lapangan standar internasional secara instan, sewa peralatan lengkap, dan nikmati fasilitas olahraga modern dalam satu platform.</p>
+                            <div class="d-flex flex-wrap gap-3 hero-actions hero-in" style="--i:4">
+                                <a href="reservasi.html" class="btn btn-club">Booking Lapangan</a>
+                                <a href="#lapangan" class="btn btn-ghost">Lihat Fasilitas</a>
+                            </div>
+                            <ul class="hero-facts hero-in" style="--i:5">
+                                <li>Buka setiap hari 07.00 - 23.00 WIB</li>
+                                <li>Kaca tempered 12mm</li>
+                                <li>Lampu LED 500 Lux</li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="hero-visual hero-in" style="--i:3">
+                                <div class="hero-main"><img src="img/padelmate-hero-logo.svg" alt="Logo PadelMate dengan monogram PM dan raket padel"></div>
+                                <div class="hero-side"><img src="img/pro-shop-olahraga.jpg" alt="Raket dan bola padel"></div>
+                                <div class="hero-chip"><strong>PADELMATE</strong>Club &bull; Courts &bull; Community</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="lapangan" class="section-pad">
+                <div class="container">
+                    <div class="section-head">
+                        <h2 class="display">Pilihan Lapangan &amp; Fasilitas</h2>
+                        <p>Pilih arena terbaik sesuai kebutuhan pertandinganmu</p>
+                    </div>
+                    <div class="row g-4 g-lg-5 courts-grid justify-content-center">
+                        <div class="col-md-6 col-lg-4">
+                            <article class="card custom-card">
+                                <div class="card-media"><img src="img/lapangan-indoor-a.jpg" alt="Lapangan Indoor Arena A" loading="lazy"></div>
+                                <div class="card-copy card-body">
+                                    <span class="tag">Indoor &bull; AC</span>
+                                    <h3>Indoor Arena A (Panoramic)</h3>
+                                    <p>Lapangan kaca panoramik standar WPT dengan pencahayaan anti-silau dan pendingin ruangan.</p>
+                                    <details class="card-details">
+                                        <summary class="card-foot">
+                                            <span class="price">Rp 350.000 / jam</span>
+                                            <span class="link-detail"><span class="lbl-open">Detail</span><span class="lbl-close">Tutup</span><svg class="chev" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+                                        </summary>
+                                        <div class="detail-inner">
+                                            <h4>Spesifikasi</h4>
+                                            <ul class="detail-list">
+                                                <li>Ukuran lapangan resmi 20m x 10m dengan kaca tempered 12mm.</li>
+                                                <li>Pendingin ruangan dan pencahayaan anti-silau.</li>
+                                                <li>Lampu sorot LED 500 Lux bebas bayangan untuk permainan malam hari.</li>
+                                                <li>Akses gratis ke ruang ganti, shower air hangat, dan area parkir luas.</li>
+                                            </ul>
+                                            <a href="reservasi.html#form" class="btn btn-solid sm">Booking lapangan ini</a>
+                                        </div>
+                                    </details>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4">
+                            <article class="card custom-card">
+                                <div class="card-media"><img src="img/lapangan-indoor-b.jpg" alt="Lapangan Indoor Arena B" loading="lazy"></div>
+                                <div class="card-copy card-body">
+                                    <span class="tag">Indoor</span>
+                                    <h3>Indoor Arena B (Club Court)</h3>
+                                    <p>Rumput sintetis monofilamen kualitas premium, cocok untuk latihan rutin maupun sparing santai.</p>
+                                    <details class="card-details">
+                                        <summary class="card-foot">
+                                            <span class="price">Rp 300.000 / jam</span>
+                                            <span class="link-detail"><span class="lbl-open">Detail</span><span class="lbl-close">Tutup</span><svg class="chev" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+                                        </summary>
+                                        <div class="detail-inner">
+                                            <h4>Spesifikasi</h4>
+                                            <ul class="detail-list">
+                                                <li>Ukuran lapangan resmi 20m x 10m dengan kaca tempered 12mm.</li>
+                                                <li>Rumput sintetis monofilamen kualitas premium.</li>
+                                                <li>Lampu sorot LED 500 Lux bebas bayangan untuk permainan malam hari.</li>
+                                                <li>Akses gratis ke ruang ganti, shower air hangat, dan area parkir luas.</li>
+                                            </ul>
+                                            <a href="reservasi.html#form" class="btn btn-solid sm">Booking lapangan ini</a>
+                                        </div>
+                                    </details>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4">
+                            <article class="card custom-card">
+                                <div class="card-media"><img src="img/lapangan-outdoor.jpg" alt="Lapangan Outdoor Sky Court" loading="lazy"></div>
+                                <div class="card-copy card-body">
+                                    <span class="tag">Outdoor</span>
+                                    <h3>Outdoor Sky Court</h3>
+                                    <p>Nikmati sensasi bermain di ruang terbuka dengan sirkulasi udara segar dan pemandangan kota.</p>
+                                    <details class="card-details">
+                                        <summary class="card-foot">
+                                            <span class="price">Rp 250.000 / jam</span>
+                                            <span class="link-detail"><span class="lbl-open">Detail</span><span class="lbl-close">Tutup</span><svg class="chev" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+                                        </summary>
+                                        <div class="detail-inner">
+                                            <h4>Spesifikasi</h4>
+                                            <ul class="detail-list">
+                                                <li>Ukuran lapangan resmi 20m x 10m dengan kaca tempered 12mm.</li>
+                                                <li>Ruang terbuka dengan sirkulasi udara segar dan pemandangan kota.</li>
+                                                <li>Lampu sorot LED 500 Lux bebas bayangan untuk permainan malam hari.</li>
+                                                <li>Akses gratis ke ruang ganti, shower air hangat, dan area parkir luas.</li>
+                                            </ul>
+                                            <a href="reservasi.html#form" class="btn btn-solid sm">Booking lapangan ini</a>
+                                        </div>
+                                    </details>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="col-md-6">
+                            <article class="card custom-card">
+                                <div class="card-media"><img src="img/pro-shop-olahraga.jpg" alt="Pro Shop dan Rental Raket" loading="lazy"></div>
+                                <div class="card-copy card-body">
+                                    <span class="tag">Equipment</span>
+                                    <h3>Pro Shop &amp; Rental Raket</h3>
+                                    <p>Penyewaan raket padel carbon, pembelian bola baru, grip, dan aksesoris olahraga lengkap.</p>
+                                    <details class="card-details">
+                                        <summary class="card-foot">
+                                            <span class="price">Mulai Rp 50.000</span>
+                                            <span class="link-detail"><span class="lbl-open">Detail</span><span class="lbl-close">Tutup</span><svg class="chev" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+                                        </summary>
+                                        <div class="detail-inner">
+                                            <h4>Spesifikasi</h4>
+                                            <ul class="detail-list">
+                                                <li>Penyewaan raket padel carbon.</li>
+                                                <li>Pembelian bola baru, grip, dan aksesoris olahraga lengkap.</li>
+                                                <li>Tulis kebutuhan sewa di kolom Catatan Tambahan saat reservasi.</li>
+                                            </ul>
+                                            <a href="reservasi.html#form" class="btn btn-solid sm">Reservasi lapangan</a>
+                                        </div>
+                                    </details>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="col-md-6">
+                            <article class="card custom-card">
+                                <div class="card-media"><img src="img/fasilitas-olahraga.jpg" alt="Interior cafe dan lounge PadelMate" loading="lazy"></div>
+                                <div class="card-copy card-body">
+                                    <span class="tag">Fasilitas Umum</span>
+                                    <h3>VIP Lounge, Cafe &amp; Shower Room</h3>
+                                    <p>Ruang ganti bersih dengan air hangat, loker pribadi, serta kafe sehat untuk bersantai usai bermain.</p>
+                                    <details class="card-details">
+                                        <summary class="card-foot">
+                                            <span class="price">Gratis untuk Pemain</span>
+                                            <span class="link-detail"><span class="lbl-open">Detail</span><span class="lbl-close">Tutup</span><svg class="chev" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+                                        </summary>
+                                        <div class="detail-inner">
+                                            <h4>Spesifikasi</h4>
+                                            <ul class="detail-list">
+                                                <li>Ruang ganti bersih dengan air hangat.</li>
+                                                <li>Loker pribadi untuk barang bawaan.</li>
+                                                <li>Kafe sehat untuk bersantai usai bermain.</li>
+                                            </ul>
+                                            <a href="reservasi.html#form" class="btn btn-solid sm">Reservasi lapangan</a>
+                                        </div>
+                                    </details>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="tata-tertib" class="section-pad reserve-section">
+                <div class="container">
+                    <div class="row g-4 g-lg-5">
+                        <div class="col-lg-5">
+                            <h3 class="display info-title">Cara Reservasi Lapangan</h3>
+                            <ol class="steps">
+                                <li>Pilih jenis lapangan dan tanggal bermain pada formulir.</li>
+                                <li>Isi data diri dan jumlah pemain dengan lengkap.</li>
+                                <li>Klik tombol konfirmasi dan simpan kode booking Anda.</li>
+                                <li>Datang 15 menit sebelum jadwal untuk registrasi ulang.</li>
+                            </ol>
+                            <a href="reservasi.html" class="btn btn-solid mt-3">Mulai reservasi</a>
+                        </div>
+                        <div class="col-lg-6 offset-lg-1 mt-5 mt-lg-0">
+                            <h4 class="display info-title" style="font-size:1.9rem">Ketentuan Bermain</h4>
+                            <ul class="rules">
+                                <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Wajib menggunakan sepatu olahraga non-marking.</span></li>
+                                <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></span><span>Dilarang membawa makanan dan minuman ke dalam area rumput lapangan.</span></li>
+                                <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span>Pembatalan jadwal maksimal dilakukan H-1 sebelum waktu main.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="faq" class="section-pad">
+                <div class="container">
+                    <div class="row g-4 g-lg-5">
+                        <div class="col-lg-4">
+                            <h2 class="display" style="font-size:clamp(2rem,3.6vw,3.2rem);color:var(--heading)">Pertanyaan yang sering diajukan</h2>
+                        </div>
+                        <div class="col-lg-7 offset-lg-1">
+                            <div class="faq-native" id="faqList">
+                                <details class="faq-item">
+                                    <summary class="faq-question">
+                                        <span>Bagaimana cara membatalkan atau mengubah jadwal?</span>
+                                        <svg class="faq-chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="faq-answer">Pembatalan jadwal maksimal dilakukan H-1 sebelum waktu main.</div>
+                                </details>
+                                <details class="faq-item">
+                                    <summary class="faq-question">
+                                        <span>Apakah saya bisa menyewa raket dan bola?</span>
+                                        <svg class="faq-chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="faq-answer">Bisa. Pro Shop menyediakan sewa raket padel carbon serta bola baru, grip, dan aksesoris. Tulis kebutuhan Anda di kolom Catatan Tambahan saat reservasi.</div>
+                                </details>
+                                <details class="faq-item">
+                                    <summary class="faq-question">
+                                        <span>Sepatu apa yang boleh dipakai?</span>
+                                        <svg class="faq-chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="faq-answer">Wajib menggunakan sepatu olahraga non-marking. Makanan dan minuman tidak boleh dibawa ke area rumput lapangan.</div>
+                                </details>
+                                <details class="faq-item">
+                                    <summary class="faq-question">
+                                        <span>Jam berapa lapangan buka?</span>
+                                        <svg class="faq-chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="faq-answer">Setiap hari pukul 07.00 - 23.00 WIB. Booking pertama di jam pagi (07.00 - 11.00 WIB) mendapat diskon 20% untuk member baru.</div>
+                                </details>
+                                <details class="faq-item">
+                                    <summary class="faq-question">
+                                        <span>Fasilitas apa yang gratis untuk pemain?</span>
+                                        <svg class="faq-chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="faq-answer">Ruang ganti, shower air hangat, loker pribadi, dan area parkir luas gratis untuk semua pemain.</div>
+                                </details>
+                                <details class="faq-item">
+                                    <summary class="faq-question">
+                                        <span>Kapan saya harus datang?</span>
+                                        <svg class="faq-chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="faq-answer">Datang 15 menit sebelum jadwal untuk registrasi ulang.</div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="lokasi" class="section-pad reserve-section">
+                <div class="container">
+                    <div class="row g-4 g-lg-5 align-items-stretch">
+                        <div class="col-lg-5">
+                            <h2 class="display info-title">Kunjungi kami</h2>
+                            <div class="loc-item"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><strong>Alamat</strong><br>Jl. Srengseng Sawah, Jagakarsa, Jakarta Selatan</div></div>
+                            <div class="loc-item"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><strong>Jam buka</strong><br>Setiap hari 07.00 - 23.00 WIB</div></div>
+                            <a class="btn btn-solid mt-3" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Srengseng+Sawah+Jagakarsa+Jakarta+Selatan" target="_blank" rel="noopener">Buka di Google Maps</a>
+                        </div>
+                        <div class="col-lg-7"><iframe class="map-frame" title="Peta lokasi PadelMate" loading="lazy" src="https://maps.google.com/maps?q=Jl.%20Srengseng%20Sawah%20Jagakarsa%20Jakarta%20Selatan&amp;output=embed"></iframe></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="row g-4 g-lg-5">
+                    <div class="col-lg-5">
+                        <a class="brand" href="#beranda"><span class="brand-mark"></span>PADEL<em>MATE</em></a>
+                        <p class="mb-0" style="max-width: 24em;">Main padel lebih mudah &amp; seru. Booking lapangan standar internasional dan nikmati fasilitas olahraga modern.</p>
+                    </div>
+                    <div class="col-6 col-lg-3 offset-lg-1">
+                        <h4>Jelajahi</h4>
+                        <ul>
+                            <li><a href="#beranda">Beranda</a></li>
+                            <li><a href="#lapangan">Lapangan &amp; Fasilitas</a></li>
+                            <li><a href="#tata-tertib">Aturan Main</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="reservasi.html">Reservasi</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <h4>Kunjungi kami</h4>
+                        <ul>
+                            <li>Jl. Srengseng Sawah, Jagakarsa, Jakarta Selatan</li>
+                            <li>Buka setiap hari 07.00 - 23.00 WIB</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="footer-base mb-0">&copy; 2026 PadelMate Indonesia - Tugas Besar Desain Web Kelompok AJA.<br>Foto: <a href="https://commons.wikimedia.org/wiki/File:Kith_Ivy_padel_court_in_Vanderbilt_Hall,_September_2025.jpg">Pi.1415926535</a>, <a href="https://commons.wikimedia.org/wiki/File:Starmugs_Cafe_interior_on_Lordship_Lane_Tottenham_London_England_02.jpg">Acabashi</a>, dan <a href="https://commons.wikimedia.org/wiki/File:Gemma_en_toeno_del_World_Padel_Tour.png">Laurix67</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; raket dan bola: <a href="https://commons.wikimedia.org/wiki/File:Padel_rackets_and_balls.jpg">Anton Gustafsson</a> (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>). Semua digunakan tanpa perubahan.</p>
+            </div>
+        </footer>
+
+        <a href="#top" class="to-top" aria-label="Kembali ke atas">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+        </a>
+    </div>
+</body>
+</html>
