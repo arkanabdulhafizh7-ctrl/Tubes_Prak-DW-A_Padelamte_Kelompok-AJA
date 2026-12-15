@@ -82,7 +82,21 @@ Tahap *mockup* (`docs/mockup/`) menerapkan identitas visual PadelMate, warna, ti
 | :---: | :---: | :---: |
 | <img src="docs/mockup/04-modal-konfirmasi-desktop-mockup.svg" alt="Mockup modal konfirmasi desktop" width="280"> | <img src="docs/mockup/04-modal-konfirmasi-tablet-mockup.svg" alt="Mockup modal konfirmasi tablet" width="280"> | <img src="docs/mockup/04-modal-konfirmasi-mobile-mockup.svg" alt="Mockup modal konfirmasi mobile" width="280"> |
 
----
+| Desktop | Tablet | Mobile |
+| :---: | :---: | :---: |
+| <img src="docs/mockup/01-beranda-desktop-mockup.svg" alt="Mockup beranda desktop" width="280"> | <img src="docs/mockup/01-beranda-tablet-mockup.svg" alt="Mockup beranda tablet" width="280"> | <img src="docs/mockup/01-beranda-mobile-mockup.svg" alt="Mockup beranda mobile" width="280"> |
+
+### Mockup Halaman Reservasi
+
+| Desktop | Tablet | Mobile |
+| :---: | :---: | :---: |
+| <img src="docs/mockup/02-reservasi-desktop-mockup.svg" alt="Mockup reservasi desktop" width="280"> | <img src="docs/mockup/02-reservasi-tablet-mockup.svg" alt="Mockup reservasi tablet" width="280"> | <img src="docs/mockup/02-reservasi-mobile-mockup.svg" alt="Mockup reservasi mobile" width="280"> |
+
+### Mockup Konfirmasi Reservasi Berhasil
+
+| Desktop | Tablet | Mobile |
+| :---: | :---: | :---: |
+| <img src="docs/mockup/03-konfirmasi-berhasil-desktop-mockup.svg" alt="Mockup konfirmasi desktop" width="280"> | <img src="docs/mockup/03-konfirmasi-berhasil-tablet-mockup.svg" alt="Mockup konfirmasi tablet" width="280"> | <img src="docs/mockup/03-konfirmasi-berhasil-mobile-mockup.svg" alt="Mockup konfirmasi mobile" width="280"> |
 
 ## 4. Hasil Implementasi Website & Pengujian Responsif
 
