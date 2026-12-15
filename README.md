@@ -85,6 +85,9 @@ Tahap *mockup* (`docs/mockup/`) menerapkan identitas visual PadelMate, warna, ti
 
 ### Mockup Konfirmasi Reservasi Berhasil
 
+| Desktop | Tablet | Mobile |
+| :---: | :---: | :---: |
+| <img src="docs/mockup/03-konfirmasi-berhasil-desktop-mockup.svg" alt="Mockup konfirmasi desktop" width="280"> | <img src="docs/mockup/03-konfirmasi-berhasil-tablet-mockup.svg" alt="Mockup konfirmasi tablet" width="280"> | <img src="docs/mockup/03-konfirmasi-berhasil-mobile-mockup.svg" alt="Mockup konfirmasi mobile" width="280"> |
 
 
 ### Mockup Modal Konfirmasi
